@@ -36,7 +36,6 @@ $publicFiles = @(
     'assets/img/projects/najjarbooks.png',
     'assets/img/projects/rahlet-hamlna.png',
     'assets/docs/Anas_AlNajjar_CV_Regional_EN.pdf',
-    'assets/docs/Anas_AlNajjar_CV_ATS_EN.pdf',
     'assets/docs/Anas_AlNajjar_Capability_Statement_EN.pdf',
     'assets/docs/Anas_AlNajjar_Portfolio_EN.pdf',
     'assets/docs/ERPNext_Case_Study_EN.pdf',
@@ -88,6 +87,8 @@ $runtimeFiles = @('Dockerfile', 'docker-compose.yml', '.dockerignore', 'backup.s
 $web = 'source/public_html'
 $files = @{}
 foreach ($file in $publicFiles) { $files.Add("$web/$file", "portfolio/$file") }
+# Keep the legacy ATS download URL on the same approved CV.
+$files.Add("$web/assets/docs/Anas_AlNajjar_CV_ATS_EN.pdf", 'portfolio/assets/docs/Anas_AlNajjar_CV_Regional_EN.pdf')
 foreach ($file in $osFiles) { $files.Add("$web/os/$file", $file) }
 foreach ($file in $runtimeFiles) { $files.Add($file, "deploy/production/$file") }
 $files.Add("$web/.htaccess", 'deploy/production/portfolio.htaccess')
