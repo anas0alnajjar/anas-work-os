@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "id": "erpnext-case-management",
+  "slug": "erpnext-case-management",
+  "status": "historical-implemented-system",
+  "platform": "Frappe / ERPNext",
+  "template": "enterprise-system",
+  "privacy": {
+    "classification": "public-redacted",
+    "handling": {
+      "en": "Only redacted screenshots from the existing public case-study document are used. No beneficiary names, contact details, case narratives, or unredacted records are published.",
+      "ar": "تُستخدم فقط صور منقّحة من وثيقة دراسة الحالة العامة الموجودة. لا تُنشر أسماء مستفيدين أو بيانات اتصال أو سرديات حالات أو سجلات غير منقّحة."
+    }
+  },
+  "urls": {
+    "en": "https://anas.masar-up.com/projects/erpnext-case-management/",
+    "ar": "https://anas.masar-up.com/projects/erpnext-case-management/ar/",
+    "pdf_en": "https://anas.masar-up.com/assets/docs/ERPNext_Case_Study_EN.pdf",
+    "pdf_ar": "https://anas.masar-up.com/assets/docs/ERPNext_Case_Study_AR.pdf"
+  },
+  "pdf": {
+    "filename_en": "ERPNext_Case_Study_EN.pdf",
+    "filename_ar": "ERPNext_Case_Study_AR.pdf",
+    "author": "Anas Al-Najjar",
+    "subject": "Case study: a locally deployed Frappe/ERPNext case-management information system",
+    "keywords": [
+      "information management",
+      "case management",
+      "ERPNext",
+      "Frappe",
+      "operational data systems"
+    ]
+  },
+  "metrics": [
+    {
+      "value": "10,409",
+      "label": {
+        "en": "child records in the implemented system",
+        "ar": "سجل طفل ضمن النظام المنفذ"
+      },
+      "evidence": "Existing public case-study PDF and redacted dashboard screenshot",
+      "qualification": "Historical system count; not presented as a current count or an improvement percentage."
+    },
+    {
+      "value": "~40",
+      "label": {
+        "en": "case managers trained and supported",
+        "ar": "مدير حالة تلقّوا التدريب والدعم"
+      },
+      "evidence": "Existing public case-study PDF and current portfolio content",
+      "qualification": "Approximate historical participant/user count; no current adoption claim."
+    }
+  ],
+  "architecture": [
+    {
+      "key": "sources",
+      "index": "01",
+      "title": {
+        "en": "Source records",
+        "ar": "مصادر البيانات"
+      },
+      "detail": {
+        "en": "Al-Yaseer, KoBo and Excel-based records",
+        "ar": "بيانات اليسير وKoBo وExcel"
+      }
+    },
+    {
+      "key": "registry",
+      "index": "02",
+      "title": {
+        "en": "Core records",
+        "ar": "السجلات الأساسية"
+      },
+      "detail": {
+        "en": "Child, household and linked case information",
+        "ar": "معلومات الطفل والأسرة والحالة المترابطة"
+      }
+    },
+    {
+      "key": "workflow",
+      "index": "03",
+      "title": {
+        "en": "Case work",
+        "ar": "إدارة الحالة"
+      },
+      "detail": {
+        "en": "Assessments, plans, services, visits and referrals",
+        "ar": "التقييمات والخطط والخدمات والزيارات والإحالات"
+      }
+    },
+    {
+      "key": "controls",
+      "index": "04",
+      "title": {
+        "en": "Quality and access",
+        "ar": "ضبط الجودة والوصول"
+      },
+      "detail": {
+        "en": "Validation, duplicate alerts, access roles and history",
+        "ar": "قواعد التحقق وتنبيهات التكرار وصلاحيات المستخدمين وسجل التغييرات"
+      }
+    },
+    {
+      "key": "outputs",
+      "index": "05",
+      "title": {
+        "en": "Reporting and archive",
+        "ar": "التقارير والأرشفة"
+      },
+      "detail": {
+        "en": "Search, follow-up, reports, dashboards and archives",
+        "ar": "البحث والمتابعة والتقارير ولوحات المعلومات والأرشفة"
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "number": 1,
+      "file": "figure-01-centralized-child-registry.png",
+      "title": {
+        "en": "Central child registry",
+        "ar": "السجل المركزي للأطفال"
+      },
+      "caption": {
+        "en": "Child and case records in one searchable registry. Personal fields are masked.",
+        "ar": "سجلات الأطفال والحالات ضمن سجل واحد قابل للبحث. حُجبت الحقول الشخصية."
+      },
+      "orientation": "landscape"
+    },
+    {
+      "number": 2,
+      "file": "figure-02-integrated-case-profile.png",
+      "title": {
+        "en": "Linked case record",
+        "ar": "سجل الحالة المترابط"
+      },
+      "caption": {
+        "en": "Child, household, assessment and case data within one record.",
+        "ar": "بيانات الطفل والأسرة والتقييم والحالة ضمن سجل واحد."
+      },
+      "orientation": "portrait"
+    },
+    {
+      "number": 3,
+      "file": "figure-03-case-plan-interventions.png",
+      "title": {
+        "en": "Case plan and required services",
+        "ar": "خطة الحالة والخدمات المطلوبة"
+      },
+      "caption": {
+        "en": "Plan goals, required actions, providers and dates stored with the case.",
+        "ar": "أهداف الخطة والإجراءات المطلوبة ومقدمو الخدمات والتواريخ ضمن سجل الحالة."
+      },
+      "orientation": "landscape"
+    },
+    {
+      "number": 4,
+      "file": "figure-04-data-quality-validation.png",
+      "title": {
+        "en": "Duplicate detection in the report view",
+        "ar": "اكتشاف التكرار في عرض التقرير"
+      },
+      "caption": {
+        "en": "Alerts flag repeated national IDs across child records.",
+        "ar": "تنبيهات تظهر تكرار الرقم الوطني بين سجلات الأطفال."
+      },
+      "orientation": "landscape"
+    },
+    {
+      "number": 5,
+      "file": "figure-05-role-based-permissions.png",
+      "title": {
+        "en": "Role-based permissions",
+        "ar": "صلاحيات مبنية على الأدوار"
+      },
+      "caption": {
+        "en": "Read and write access configured by role and document type.",
+        "ar": "صلاحيات القراءة والكتابة مضبوطة حسب الدور ونوع السجل."
+      },
+      "orientation": "portrait"
+    },
+    {
+      "number": 6,
+      "file": "figure-06-operational-dashboard.png",
+      "title": {
+        "en": "Operational dashboard",
+        "ar": "لوحة متابعة تشغيلية"
+      },
+      "caption": {
+        "en": "A management dashboard built from the working database.",
+        "ar": "لوحة متابعة إدارية مبنية على قاعدة بيانات النظام."
+      },
+      "orientation": "landscape"
+    }
+  ],
+  "stack": [
+    "Frappe Framework",
+    "ERPNext",
+    "Python",
+    "MariaDB",
+    "Role-based access",
+    "Local network deployment",
+    "Reports and dashboards",
+    "Backup and archiving"
+  ],
+  "evidence_ledger": [
+    {
+      "claim": {
+        "en": "The system held 10,409 child records.",
+        "ar": "احتوى النظام على 10,409 سجلات أطفال."
+      },
+      "basis": {
+        "en": "Existing public case-study PDF and its redacted dashboard screenshot.",
+        "ar": "دراسة الحالة العامة الموجودة وصورة لوحة المتابعة المنقّحة ضمنها."
+      },
+      "status": "documented",
+      "limit": {
+        "en": "Historical count only; no source database is included in the repository and no current count is claimed.",
+        "ar": "عدد تاريخي فقط؛ لا تتضمن المستودعات قاعدة البيانات المصدرية ولا يُدّعى أنه عدد حالي."
+      }
+    },
+    {
+      "claim": {
+        "en": "Approximately 40 case managers were supported through training and system use.",
+        "ar": "دُعم نحو 40 مدير حالة عبر التدريب واستخدام النظام."
+      },
+      "basis": {
+        "en": "Existing public case-study PDF and current portfolio copy.",
+        "ar": "دراسة الحالة العامة الموجودة ونص المحفظة الحالي."
+      },
+      "status": "documented-approximate",
+      "limit": {
+        "en": "Approximate historical figure; no claim about present-day active users.",
+        "ar": "رقم تاريخي تقريبي؛ لا توجد مطالبة بعدد المستخدمين النشطين حالياً."
+      }
+    },
+    {
+      "claim": {
+        "en": "The implementation centralized records and supported validation, access control, reporting and archiving.",
+        "ar": "وحّد التنفيذ السجلات ودعم التحقق وضبط الوصول والتقارير والأرشفة."
+      },
+      "basis": {
+        "en": "Existing case-study narrative and six redacted interface screenshots.",
+        "ar": "سرد دراسة الحالة الموجودة وست صور واجهة منقّحة."
+      },
+      "status": "documented-qualitative",
+      "limit": {
+        "en": "No quantified time saving, error reduction or service impact is published.",
+        "ar": "لا تُنشر وفورات زمنية أو نسب خفض أخطاء أو أثر خدمي كمي."
+      }
+    },
+    {
+      "claim": {
+        "en": "The screenshots represent the implemented system.",
+        "ar": "تمثل الصور النظام الذي نُفّذ."
+      },
+      "basis": {
+        "en": "Images extracted from the pre-existing public PDF; redactions were already present.",
+        "ar": "صور مستخرجة من ملف PDF العام الموجود مسبقاً؛ وكانت عمليات الحجب موجودة فيه."
+      },
+      "status": "documented-with-provenance",
+      "limit": {
+        "en": "Original standalone screenshots and unredacted source files are not available in the repository.",
+        "ar": "لا تتوفر الصور الأصلية المنفصلة أو ملفات المصدر غير المنقّحة في المستودع."
+      }
+    }
+  ],
+  "locales": {
+    "en": {
+      "language_name": "English",
+      "meta_title": "ERPNext Case Management System | Anas Al-Najjar",
+      "meta_description": "How I designed and delivered a locally deployed Frappe/ERPNext system for connected child, household and case-management workflows.",
+      "eyebrow": "Enterprise system case study",
+      "title": "Case Management Information System",
+      "subtitle": "A locally deployed Frappe/ERPNext system that connected fragmented child, household and case-work information in one operational workflow.",
+      "status_label": "Implemented system",
+      "context_value": "Local network deployment",
+      "brief_index": "01 / CASE STUDY",
+      "hero_statement": "Designed around the real case-management workflow—not a generic ERP structure.",
+      "brief_role": "System design, customization, deployment, training and support",
+      "brief_privacy": "Public redacted evidence only",
+      "executive_title": "From fragmented records to one working system",
+      "executive": [
+        "Case information was spread across Al-Yaseer, KoBo and Excel. A complete history could sit across several files, while documents, interventions and follow-up lived in separate places.",
+        "I designed and customized a Frappe/ERPNext system around the way case managers actually worked. It connected child and household records with assessments, plans, interventions, visits, referrals, documents and operational reporting."
+      ],
+      "challenge_title": "Business challenge",
+      "challenge_intro": "The issue was not a missing form. It was the absence of a dependable information flow across day-to-day case work.",
+      "challenges": [
+        "Records were distributed across legacy software, KoBo submissions and Excel files.",
+        "Case histories, household links and supporting documents were difficult to retrieve as one record.",
+        "Repeated manual steps created duplicate and incomplete data.",
+        "Reporting needed structured, searchable information from the working system."
+      ],
+      "objectives_title": "Objectives",
+      "objectives": [
+        "Create a structured child, household and case registry.",
+        "Reflect familiar operational forms and terminology to reduce adoption friction.",
+        "Connect assessments, plans, services, visits, referrals and documents.",
+        "Introduce validation, duplicate alerts, permissions and record history.",
+        "Support operational search, follow-up, dashboards, reports, backups and archiving."
+      ],
+      "role_title": "My role and responsibilities",
+      "role_intro": "I led the technical delivery: workflow discovery, data modelling, Frappe/ERPNext customization, local deployment, user training and ongoing support.",
+      "responsibilities": [
+        "Mapped the existing forms, terminology and information relationships.",
+        "Designed the data model and customized forms and workflows.",
+        "Built validation rules, duplicate alerts, roles and permissions.",
+        "Deployed the system locally and handled device and network setup.",
+        "Trained users and supported reporting, maintenance, backups and archiving."
+      ],
+      "architecture_title": "Operational information architecture",
+      "architecture_intro": "The architecture connects source records to a structured registry, day-to-day case work, operational controls and reporting.",
+      "implementation_title": "Delivery and operations",
+      "implementation_intro": "I delivered the system in practical iterations: model the workflow, add controls, deploy for the local environment, then improve it with users.",
+      "implementation_steps": [
+        {
+          "title": "Model the workflow",
+          "text": "Translate existing forms, terminology and hand-offs into linked records and clear case stages."
+        },
+        {
+          "title": "Build quality into entry",
+          "text": "Use required fields, validation, duplicate warnings and role-based access inside the working interface."
+        },
+        {
+          "title": "Deploy for the environment",
+          "text": "Run the system on the local network, configure device access and support backups and archiving."
+        },
+        {
+          "title": "Train and refine",
+          "text": "Train case managers, resolve day-to-day issues and improve forms and reports from operational feedback."
+        }
+      ],
+      "workflows_title": "Operational workflows supported",
+      "workflows": [
+        {
+          "title": "Registration and household linkage",
+          "text": "Create a searchable child record and connect it to household information and related cases."
+        },
+        {
+          "title": "Assessment to case plan",
+          "text": "Retain assessment information and connect planned interventions to the active case record."
+        },
+        {
+          "title": "Service and follow-up history",
+          "text": "Record services, visits, referrals, notes, attachments and activity in a traceable sequence."
+        },
+        {
+          "title": "Quality and controlled access",
+          "text": "Surface missing or duplicate information and limit access according to operational roles."
+        },
+        {
+          "title": "Management visibility",
+          "text": "Provide searchable records, reports and dashboards for operational follow-up and archiving."
+        }
+      ],
+      "results_title": "What the system changed",
+      "results_intro": "At implementation scale, the system held 10,409 child records and supported approximately 40 case managers.",
+      "outcomes": [
+        "One searchable registry for child, household and case information.",
+        "Assessments, plans, services, visits, referrals and documents linked to the same case history.",
+        "Validation, duplicate warnings and role-based permissions at the point of work.",
+        "Operational reports and dashboards generated from the structured database."
+      ],
+      "evidence_title": "Project scope and notes",
+      "evidence_intro": "I have kept this account to what the project materials support. The screenshots are redacted, the figures are historical and no confidential case information is included.",
+      "screenshots_title": "Inside the system",
+      "screenshots_intro": "Screens from the implemented system. Personal information is masked.",
+      "stack_title": "Technology and delivery",
+      "download_label": "Download English PDF",
+      "back_label": "Back to portfolio",
+      "language_label": "العربية",
+      "figure_label": "Figure",
+      "document_note": "Enterprise system case study by Anas Al-Najjar.",
+      "editorial_v2": {
+        "hero_deck": "I designed and delivered a Frappe/ERPNext case-management system that connected child, household, assessment, service and follow-up records on a local network.",
+        "role": "System architecture, data model, Frappe customization, deployment and user support",
+        "deployment": "Local network deployment",
+        "background_title": "Project background",
+        "background": [
+          "The case-management team was working across Al-Yaseer, KoBo and Excel. Child details, household links, assessments, documents and follow-up were distributed across different files and tools.",
+          "The system needed to preserve familiar forms and Arabic terminology while giving case managers one record they could search, update and report from."
+        ],
+        "architecture_title": "Architecture and design decisions",
+        "architecture": [
+          "I modelled the system around three linked records: child, household and case. The case record brought assessment, protection, plan, visits, referrals and related information into one working profile.",
+          "Case plans used linked tables for goals, required actions, service providers and dates. Attachments and activity history stayed with the record, while reports and dashboards read from the same structured database.",
+          "I chose Frappe/ERPNext because it let me build connected records and forms quickly while relying on mature user management, permissions, reporting and change history. Its open-source, self-hosted model reduced cost and cloud dependence, while my familiarity with the platform and its documentation made it practical to extend as requirements evolved."
+        ],
+        "inside_title": "Inside the system",
+        "inside_intro": "The interface was customized around the team's forms, terminology and review process.",
+        "features": [
+          {
+            "figure": 3,
+            "title": "Validation and duplicate detection",
+            "body": "Required fields and form checks were combined with duplicate alerts. The report view shown here flags repeated national IDs across child records during operational review."
+          },
+          {
+            "figure": 4,
+            "title": "Permissions by role",
+            "body": "Frappe's permission manager was configured by document type and role, separating read and write access for case-management functions."
+          },
+          {
+            "figure": 5,
+            "title": "Reports and dashboards",
+            "body": "Custom report views added filters for assignment, case manager and location. The dashboard summarized records from the same working database."
+          }
+        ],
+        "implementation_title": "Implementation and deployment",
+        "implementation_intro": "I handled the technical work from workflow mapping through rollout and day-to-day support.",
+        "implementation_steps": [
+          {
+            "title": "Workflow and data model",
+            "text": "Reviewed the existing forms, field names, record relationships and reporting needs, then designed the child, household and case structure."
+          },
+          {
+            "title": "Frappe customization",
+            "text": "Built the working forms, Arabic fields, linked tables, validation rules, duplicate alerts, reports and dashboards."
+          },
+          {
+            "title": "Local deployment",
+            "text": "Deployed the system on the local network, configured fixed-IP and device access, and supported backups and archiving."
+          },
+          {
+            "title": "Rollout and support",
+            "text": "Trained approximately 40 case managers, resolved day-to-day issues and refined forms and reports from operational feedback."
+          }
+        ],
+        "outcomes_title": "Project outcomes",
+        "outcomes": [
+          "By rollout, 10,409 child records were available in one searchable system, and approximately 40 case managers had been trained and supported.",
+          "The project delivered a maintainable local system for day-to-day case work and management reporting."
+        ],
+        "stack_title": "Technology stack",
+        "stack": [
+          "Frappe Framework",
+          "ERPNext",
+          "Python",
+          "MariaDB"
+        ]
+      }
+    },
+    "ar": {
+      "language_name": "العربية",
+      "meta_title": "نظام إدارة حالات ERPNext | أنس النجار",
+      "meta_description": "كيف صممت ونفذت نظاماً محلياً مبنياً على Frappe وERPNext لربط بيانات الأطفال والأسر وسير عمل إدارة الحالات.",
+      "eyebrow": "دراسة حالة · نظام مؤسسي",
+      "title": "نظام معلومات لإدارة الحالات",
+      "subtitle": "نظام محلي مبني على Frappe وERPNext ربط معلومات الأطفال والأسر وعمل الحالات ضمن سير تشغيلي واحد.",
+      "status_label": "نظام منفذ",
+      "context_value": "نشر على شبكة محلية",
+      "brief_index": "01 / دراسة حالة",
+      "hero_statement": "صممت النظام حول سير إدارة الحالة الفعلي، لا حول قالب ERP جاهز.",
+      "brief_role": "تصميم النظام والتخصيص والنشر والتدريب والدعم",
+      "brief_privacy": "صور عامة منقّحة فقط",
+      "executive_title": "من سجلات متفرقة إلى نظام عمل واحد",
+      "executive": [
+        "كانت معلومات الحالات موزعة بين اليسير وKoBo وملفات Excel. وقد يمتد تاريخ الحالة الواحدة على عدة ملفات، بينما تبقى الوثائق والتدخلات والمتابعة في أماكن منفصلة.",
+        "صممت وخصصت نظاماً مبنياً على Frappe وERPNext انطلاقاً من طريقة عمل مديري الحالات. ربط النظام سجلات الأطفال والأسر بالتقييمات والخطط والتدخلات والزيارات والإحالات والوثائق والتقارير التشغيلية."
+      ],
+      "challenge_title": "التحدي التشغيلي",
+      "challenge_intro": "لم تكن المشكلة غياب نموذج، بل غياب تدفق معلومات موثوق يربط تفاصيل العمل اليومي على الحالة.",
+      "challenges": [
+        "توزعت السجلات بين برنامج قديم وإرسالات KoBo وملفات Excel.",
+        "صَعُب الوصول إلى تاريخ الحالة وروابط الأسرة والوثائق ضمن سجل واحد.",
+        "أدت الخطوات اليدوية المتكررة إلى بيانات مكررة أو ناقصة.",
+        "احتاج إعداد التقارير إلى معلومات منظمة وقابلة للبحث من داخل نظام العمل."
+      ],
+      "objectives_title": "الأهداف",
+      "objectives": [
+        "إنشاء سجل منظم للأطفال والأسر والحالات.",
+        "الحفاظ على النماذج والمصطلحات المألوفة لتقليل عوائق التبني.",
+        "ربط التقييمات والخطط والخدمات والزيارات والإحالات والوثائق.",
+        "إدخال قواعد تحقق وتنبيهات تكرار وصلاحيات وسجل للتغييرات.",
+        "دعم البحث والمتابعة ولوحات المتابعة والتقارير والنسخ الاحتياطي والأرشفة."
+      ],
+      "role_title": "دوري ومسؤولياتي",
+      "role_intro": "توليت التسليم التقني للنظام: فهم سير العمل، تصميم نموذج البيانات، تخصيص Frappe وERPNext، النشر المحلي، تدريب المستخدمين، والدعم المستمر.",
+      "responsibilities": [
+        "تحليل النماذج والمصطلحات والعلاقات بين المعلومات.",
+        "تصميم نموذج البيانات وتخصيص النماذج وسير العمل.",
+        "بناء قواعد التحقق وتنبيهات التكرار والأدوار والصلاحيات.",
+        "نشر النظام محلياً وتجهيز وصول الأجهزة والشبكة.",
+        "تدريب المستخدمين ودعم التقارير والصيانة والنسخ الاحتياطي والأرشفة."
+      ],
+      "architecture_title": "بنية المعلومات التشغيلية",
+      "architecture_intro": "تربط البنية بين السجلات المصدرية والسجل المنظم وعمل الحالة اليومي وضوابط التشغيل والتقارير.",
+      "implementation_title": "التسليم والتشغيل",
+      "implementation_intro": "نفذت النظام على مراحل عملية: نمذجة سير العمل، إضافة الضوابط، النشر بما يلائم البيئة المحلية، ثم التحسين مع المستخدمين.",
+      "implementation_steps": [
+        {
+          "title": "نمذجة سير العمل",
+          "text": "تحويل النماذج والمصطلحات ونقاط التسليم إلى سجلات مترابطة ومراحل واضحة للحالة."
+        },
+        {
+          "title": "بناء الجودة عند الإدخال",
+          "text": "تطبيق الحقول المطلوبة وقواعد التحقق وتنبيهات التكرار والصلاحيات داخل واجهة العمل."
+        },
+        {
+          "title": "النشر الملائم للبيئة",
+          "text": "تشغيل النظام على الشبكة المحلية وتجهيز وصول الأجهزة ودعم النسخ الاحتياطي والأرشفة."
+        },
+        {
+          "title": "التدريب والتحسين",
+          "text": "تدريب مديري الحالات وحل المشكلات اليومية وتحسين النماذج والتقارير وفق ملاحظات التشغيل."
+        }
+      ],
+      "workflows_title": "سير العمل التشغيلي المدعوم",
+      "workflows": [
+        {
+          "title": "التسجيل وربط الأسرة",
+          "text": "إنشاء سجل طفل قابل للبحث وربطه بمعلومات الأسرة والحالات ذات الصلة."
+        },
+        {
+          "title": "من التقييم إلى خطة الحالة",
+          "text": "حفظ معلومات التقييم وربط التدخلات المخططة بسجل الحالة النشط."
+        },
+        {
+          "title": "سجل الخدمات والمتابعة",
+          "text": "توثيق الخدمات والزيارات والإحالات والملاحظات والمرفقات والنشاط ضمن تسلسل قابل للتتبع."
+        },
+        {
+          "title": "الجودة والوصول المضبوط",
+          "text": "إظهار المعلومات الناقصة أو المكررة وتقييد الوصول وفق الأدوار التشغيلية."
+        },
+        {
+          "title": "الرؤية الإدارية",
+          "text": "توفير سجلات قابلة للبحث وتقارير ولوحات متابعة للمتابعة التشغيلية والأرشفة."
+        }
+      ],
+      "results_title": "ما الذي تغير في العمل",
+      "results_intro": "عند التنفيذ، احتوى النظام على 10,409 سجلات أطفال ودعم نحو 40 مدير حالة.",
+      "outcomes": [
+        "سجل واحد قابل للبحث لمعلومات الأطفال والأسر والحالات.",
+        "ربط التقييمات والخطط والخدمات والزيارات والإحالات والوثائق بتاريخ الحالة نفسه.",
+        "قواعد تحقق وتنبيهات تكرار وصلاحيات حسب الدور ضمن واجهة العمل.",
+        "تقارير ولوحات متابعة تشغيلية مبنية على قاعدة البيانات المنظمة."
+      ],
+      "evidence_title": "نطاق المشروع وملاحظاته",
+      "evidence_intro": "التزمت في هذا العرض بما تدعمه مواد المشروع. الصور منقّحة، والأرقام تاريخية، ولا تتضمن الدراسة أي معلومات سرية عن الحالات.",
+      "screenshots_title": "من داخل النظام",
+      "screenshots_intro": "مشاهد من النظام المنفذ. حُجبت المعلومات الشخصية.",
+      "stack_title": "التقنيات والتسليم",
+      "download_label": "تنزيل ملف PDF العربي",
+      "back_label": "العودة إلى المحفظة",
+      "language_label": "English",
+      "figure_label": "الشكل",
+      "document_note": "دراسة نظام مؤسسي من إعداد أنس النجار.",
+      "editorial_v2": {
+        "hero_deck": "صممت ونفذت نظاماً لإدارة الحالات مبنياً على Frappe وERPNext، يربط سجل الطفل والأسرة والتقييمات والخدمات والمتابعة ضمن شبكة العمل المحلية.",
+        "role": "هندسة النظام ونموذج البيانات وتخصيص Frappe والنشر ودعم المستخدمين",
+        "deployment": "استضافة محلية ضمن شبكة العمل",
+        "background_title": "خلفية المشروع",
+        "background": [
+          "كان فريق إدارة الحالة يعمل بين اليسير وKoBo وملفات Excel. توزعت بيانات الطفل والأسرة والتقييم والوثائق والمتابعة على أكثر من ملف وأداة.",
+          "كان المطلوب الحفاظ على النماذج والمصطلحات العربية المألوفة، مع توفير سجل واحد يستطيع مدير الحالة البحث فيه وتحديثه واستخراج التقارير منه."
+        ],
+        "architecture_title": "بنية النظام وقرارات التصميم",
+        "architecture": [
+          "بنيت نموذج البيانات على ثلاثة سجلات مترابطة: الطفل والأسرة والحالة. جمع سجل الحالة التقييم والحماية والخطة والزيارات والإحالات وبقية معلومات المتابعة ضمن ملف عمل واحد.",
+          "استخدمت خطة الحالة جداول مرتبطة للأهداف والإجراءات المطلوبة ومقدمي الخدمات والتواريخ. بقيت المرفقات وسجل النشاط مع الحالة، واعتمدت التقارير ولوحات المتابعة على قاعدة البيانات نفسها.",
+          "اخترت Frappe وERPNext لأنها أتاحت بناء السجلات والنماذج المترابطة بسرعة، مع الاستفادة من إدارة المستخدمين والصلاحيات والتقارير وسجل التغييرات. كما أن كونها مفتوحة المصدر وقابلة للاستضافة محلياً خفّض الكلفة والاعتماد على الخدمات السحابية، وساعدتني خبرتي بالمنصة وتوثيقها الواضح على تطويرها مع تغير احتياجات العمل."
+        ],
+        "inside_title": "من داخل النظام",
+        "inside_intro": "خصصت الواجهة لتناسب نماذج الفريق ومصطلحاته وآلية مراجعة البيانات.",
+        "features": [
+          {
+            "figure": 3,
+            "title": "التحقق واكتشاف التكرار",
+            "body": "جمعت بين الحقول الإلزامية وقواعد التحقق وتنبيهات التكرار. يوضح عرض التقرير تنبيهات الأرقام الوطنية المكررة بين سجلات الأطفال أثناء مراجعة البيانات."
+          },
+          {
+            "figure": 4,
+            "title": "الصلاحيات حسب الدور",
+            "body": "ضبطت صلاحيات Frappe حسب نوع السجل والدور الوظيفي، مع فصل صلاحيات القراءة والكتابة لوظائف إدارة الحالة."
+          },
+          {
+            "figure": 5,
+            "title": "التقارير ولوحات المتابعة",
+            "body": "أضفت تقارير قابلة للتصفية حسب التكليف ومدير الحالة والموقع، بينما تلخص لوحة المعلومات البيانات الموجودة في قاعدة النظام نفسها."
+          }
+        ],
+        "implementation_title": "التنفيذ والنشر",
+        "implementation_intro": "توليت الجانب التقني من تحليل سير العمل حتى إطلاق النظام ودعمه اليومي.",
+        "implementation_steps": [
+          {
+            "title": "سير العمل ونموذج البيانات",
+            "text": "راجعت النماذج والحقول والعلاقات بين السجلات واحتياجات التقارير، ثم صممت بنية الطفل والأسرة والحالة."
+          },
+          {
+            "title": "تخصيص Frappe",
+            "text": "بنيت نماذج العمل والحقول العربية والجداول المرتبطة وقواعد التحقق وتنبيهات التكرار والتقارير ولوحات المتابعة."
+          },
+          {
+            "title": "النشر المحلي",
+            "text": "نشرت النظام على الشبكة المحلية، وجهزت العنوان الثابت ووصول الأجهزة، ودعمت النسخ الاحتياطي والأرشفة."
+          },
+          {
+            "title": "الإطلاق والدعم",
+            "text": "دربت نحو 40 مدير حالة، وعالجت مشكلات الاستخدام اليومية، وطورت النماذج والتقارير وفق ملاحظات العمل."
+          }
+        ],
+        "outcomes_title": "نتائج المشروع",
+        "outcomes": [
+          "عند الإطلاق، أصبحت 10,409 سجلات أطفال متاحة ضمن نظام واحد قابل للبحث، وتلقى نحو 40 مدير حالة التدريب والدعم.",
+          "قدم المشروع نظاماً محلياً قابلاً للصيانة للعمل اليومي وإعداد التقارير الإدارية."
+        ],
+        "stack_title": "التقنيات المستخدمة",
+        "stack": [
+          "Frappe Framework",
+          "ERPNext",
+          "Python",
+          "MariaDB"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="كيف استخدمت Python لتتبّع التعديلات في بيانات KoBo وجمع زيارات كل حالة في تقرير واحد، وتابعت عمل الفريق والإحالات عبر Power BI.">
+  <meta name="author" content="Anas Al-Najjar">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#002347">
+  <meta property="og:title" content="أتمتة بيانات KoBo وتقارير الحالات | أنس النجار">
+  <meta property="og:description" content="كيف استخدمت Python لتتبّع التعديلات في بيانات KoBo وجمع زيارات كل حالة في تقرير واحد، وتابعت عمل الفريق والإحالات عبر Power BI.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anas.masar-up.com/projects/kobo-case-reporting/ar/">
+  <meta property="og:image" content="https://anas.masar-up.com/assets/img/og-banner-v2.png">
+  <meta property="og:locale" content="ar_SY">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="canonical" href="https://anas.masar-up.com/projects/kobo-case-reporting/ar/">
+  <link rel="alternate" hreflang="en" href="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <link rel="alternate" hreflang="ar" href="https://anas.masar-up.com/projects/kobo-case-reporting/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/css/case-study.css">
+  <title>أتمتة بيانات KoBo وتقارير الحالات | أنس النجار</title>
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "من الزيارة الميدانية إلى تقرير الحالة",
+    "description": "كيف استخدمت Python لتتبّع التعديلات في بيانات KoBo وجمع زيارات كل حالة في تقرير واحد، وتابعت عمل الفريق والإحالات عبر Power BI.",
+    "inLanguage": "ar",
+    "author": {
+        "@type": "Person",
+        "name": "Anas Al-Najjar",
+        "url": "https://anas.masar-up.com/"
+    },
+    "mainEntityOfPage": "https://anas.masar-up.com/projects/kobo-case-reporting/ar/",
+    "isPartOf": {
+        "@type": "WebSite",
+        "name": "Anas Al-Najjar",
+        "url": "https://anas.masar-up.com/"
+    },
+    "about": [
+        "Information management",
+        "Data engineering",
+        "KoBoToolbox",
+        "Case reporting",
+        "Power BI"
+    ]
+}</script>
+  </head>
+<body class="case-study case-story web-document">
+  <a class="skip-link" href="#case-main">الانتقال إلى المحتوى</a>
+
+  <header class="case-header">
+    <div class="case-container case-nav">
+      <a class="case-brand" href="../../../index.html" aria-label="الصفحة الرئيسية لأنس النجار">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span><strong>أنس النجار</strong><small>أنظمة البيانات التشغيلية</small></span>
+      </a>
+      <nav aria-label="تنقل دراسة الحالة">
+        <a href="../../../index.html#systems">العودة إلى الأنظمة المختارة</a>
+        <a href="../" lang="en" hreflang="en">English</a>
+        <a class="nav-download" href="../../../assets/docs/KoBo_Case_Reporting_AR.pdf" download>تنزيل PDF</a>      </nav>
+    </div>
+  </header>
+
+  <main id="case-main">
+    <article>
+                  <header class="client-hero">
+        <div class="case-container client-hero-grid">
+          <div class="client-hero-copy">
+            <p class="case-eyebrow">إدارة الحالات في العمل الإنساني</p>
+            <h1>من الزيارة الميدانية إلى تقرير الحالة</h1>
+            <p class="client-deck">هندسة البيانات والأتمتة وإعداد التقارير التشغيلية في برامج إدارة الحالات بالقطاع الإنساني.</p>
+          </div>
+                    <figure class="story-figure">
+            <a href="../../../assets/case-studies/kobo-case-reporting/referrals.jpg"><img src="../../../assets/case-studies/kobo-case-reporting/referrals.jpg" width="2048" height="1168" loading="eager" alt="رسوم توضح أنواع الإحالات وحالة إنجازها وطريقة التواصل"></a>
+            <figcaption>الإحالات خلال فترة محددة من عمل البرنامج، كما ظهرت في لوحة Power BI.</figcaption>
+          </figure>
+                  </div>
+      </header>
+            <section class="evidence-strip" aria-label="حجم العمل">
+        <div class="case-container metric-row">
+                      <div class="metric">
+              <strong dir="ltr">~3,000</strong>
+              <span>سجل عالجته بأدوات KoBo وPython</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">1,811</strong>
+              <span>حالة شملتها المتابعة عبر Power BI</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">1,706</strong>
+              <span>أسرة ضمن فترة المتابعة نفسها</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">40</strong>
+              <span>مدير حالة ضمن فريق البرنامج</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">5</strong>
+              <span>مشرفين ضمن الفريق نفسه</span>
+            </div>
+                  </div>
+      </section>
+
+                    <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>لماذا استخدمت معرّفين؟</h2>
+            <div><p>قد يزور الفريق الأسرة نفسها أكثر من مرة. استخدمت معرّف الاستمارة في KoBo لمعرفة أين توقفت المعالجة، ورمز الحالة لجمع الزيارات المرتبطة بها.</p><p>عند تنزيل المرفقات، يحفظ برنامج Python معرّف آخر استمارة عالجها، وفي المرة التالية يطلب من KoBoToolbox الاستمارات الأحدث فقط. وإذا تعذّر تنزيل مرفق، يعيد المحاولة. ثم يرتّب الصور في مجلدات حسب رمز الحالة أو الأسرة ويجمع الصور المرتبطة بكل ملف في مستند PDF واحد.</p></div>
+                      </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-context-grid">
+                        <div class="client-prose">
+              <h2>تتبّع التعديلات ومراجعة الأخطاء</h2>
+              <p>طابقت الاستمارات الواردة مع سجل Excel باستخدام رمز الحالة. وقبل تعديل أي حقل، سجّلت قيمته السابقة والجديدة مع معرّف الاستمارة ووقت إرسالها. وخصّصت قائمة منفصلة لمراجعة الاستمارات التي لم أجد لها حالة مطابقة.</p><p>عند تحديث حالة التحقّق لمجموعة من الاستمارات دفعة واحدة، فحصت معرّف كل استمارة والحالة المطلوبة قبل إرسال التحديث إلى KoBo. وأظهر تقرير التنفيذ الصفوف التي تعذّر تحديثها وسبب كل خطأ.</p>            </div>
+                      <figure class="story-figure">
+            <a href="../../../assets/case-studies/kobo-case-reporting/validation.png"><img src="../../../assets/case-studies/kobo-case-reporting/validation.png" width="1360" height="768" loading="lazy" alt="نتائج في Excel توضّح غياب معرّف إحدى الاستمارات ومشكلة في حالة التحقّق لأخرى"></a>
+            <figcaption>بيانات تجريبية: صفّان يحتاجان إلى تصحيح قبل إعادة المحاولة.</figcaption>
+          </figure>
+                                </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>ما الذي يدوّنه مدير الحالة؟</h2>
+            <div><p>بدأتُ من الملاحظات التي يكتبها مدير الحالة أثناء الزيارة. صمّمت تمارين عملية على تقييم الحالات، يحدّد فيها المتدرّب الملاحظة التي استند إليها في تقييمه، ثم يصوغ هدفاً قابلاً للقياس انطلاقاً من احتياج محدّد، ويبيّن في خطة الخدمات كيف سيتابع التقدّم.</p><p>وحدّدت الحقول اللازمة في Excel لربط كل مستجد برمز الحالة وتاريخ الزيارة والفريق المسؤول عنها.</p></div>
+                      </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-context-grid">
+                        <div class="client-prose">
+              <h2>تقرير واحد لكل حالة</h2>
+              <p>استخدمت Python ومكتبة Pandas لتجميع صفوف Excel حسب رمز الحالة. وفي تقرير كل حالة، رتّبت المستجدات بحسب تاريخ الزيارة ضمن أربعة مجالات: الوضع الاجتماعي، والوضع الاقتصادي، والصحة الجسدية والنفسية، والتعليم والتواصل.</p><p>نظّمت ملفات PDF في مجلدات بحسب المشرف ثم مدير الحالة. ولمراجعة عمل الفريق، أعددت ملخّصاً يبيّن عدد التحديثات في كل مجال لكل حالة.</p>            </div>
+                      <figure class="story-figure">
+            <a href="../../../assets/case-studies/kobo-case-reporting/case-report.png"><img src="../../../assets/case-studies/kobo-case-reporting/case-report.png" width="1360" height="607" loading="lazy" alt="تقرير حالة يربط المستجدات الاجتماعية والاقتصادية والصحية بتاريخ كل زيارة"></a>
+            <figcaption>بيانات تجريبية: زيارتان تحت رمز حالة واحد.</figcaption>
+          </figure>
+                                </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>متابعة الزيارات والإحالات</h2>
+            <div><p>للتقارير الدورية، طوّرت خدمة بلغة PHP تقرأ استمارات KoBo وتحسب عدد الزيارات لكل مدير حالة. اعتمدت على الأدوار المحفوظة في قاعدة البيانات ليقتصر تقرير كل مشرف على الحالات المسندة إليه. وضبطت الخدمة لترسل التقارير اليومية عبر Telegram والملخّصات الشهرية بالبريد الإلكتروني.</p><p>استخدمت Power BI لمتابعة توزيع العمل والزيارات والإحالات ضمن فريق يضمّ 40 مدير حالة و5 مشرفين. وباختيار فترة محدّدة، كنت أقارن أعداد الزيارات وأراجع الإحالات التي ما زالت قيد المتابعة.</p></div>
+                      </div>
+        </section>
+            <section class="client-section enterprise-stack">
+        <div class="case-container client-stack-grid">
+          <h2>الأدوات والمنصات</h2>
+          <ul><li><bdi dir="ltr">KoBoToolbox API</bdi></li><li><bdi dir="ltr">Python · Pandas · OpenPyXL</bdi></li><li><bdi dir="ltr">Excel</bdi></li><li><bdi dir="ltr">ReportLab · Pillow</bdi></li><li><bdi dir="ltr">PHP · TCPDF</bdi></li><li><bdi dir="ltr">SQL</bdi></li><li><bdi dir="ltr">Telegram Bot API</bdi></li><li><bdi dir="ltr">Power BI</bdi></li></ul>
+          <div class="case-actions">
+            <a class="button-secondary" href="../../../assets/docs/KoBo_Case_Reporting_AR.pdf" download>تنزيل PDF</a>            <a class="button-primary" href="../../../index.html#systems">العودة إلى الأنظمة المختارة</a>
+          </div>
+        </div>
+      </section>
+          </article>
+  </main>
+
+  <footer class="case-footer">
+    <div class="case-container"><strong>أنس النجار</strong><span>إدارة المعلومات وهندسة البيانات</span><a href="https://anas.masar-up.com/projects/kobo-case-reporting/ar/">https://anas.masar-up.com/projects/kobo-case-reporting/ar/</a></div>
+  </footer>
+
+  </body>
+</html>

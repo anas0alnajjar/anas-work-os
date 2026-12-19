@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How I designed and delivered a locally deployed Frappe/ERPNext system for connected child, household and case-management workflows.">
+  <meta name="author" content="Anas Al-Najjar">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#002347">
+  <meta property="og:title" content="ERPNext Case Management System | Anas Al-Najjar">
+  <meta property="og:description" content="How I designed and delivered a locally deployed Frappe/ERPNext system for connected child, household and case-management workflows.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anas.masar-up.com/projects/erpnext-case-management/">
+  <meta property="og:image" content="https://anas.masar-up.com/assets/img/og-banner-v2.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SY">
+  <link rel="canonical" href="https://anas.masar-up.com/projects/erpnext-case-management/">
+  <link rel="alternate" hreflang="en" href="https://anas.masar-up.com/projects/erpnext-case-management/">
+  <link rel="alternate" hreflang="ar" href="https://anas.masar-up.com/projects/erpnext-case-management/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://anas.masar-up.com/projects/erpnext-case-management/">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/case-study.css">
+  <title>ERPNext Case Management System | Anas Al-Najjar</title>
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Case Management Information System",
+    "description": "How I designed and delivered a locally deployed Frappe/ERPNext system for connected child, household and case-management workflows.",
+    "inLanguage": "en",
+    "author": {
+        "@type": "Person",
+        "name": "Anas Al-Najjar",
+        "url": "https://anas.masar-up.com/"
+    },
+    "mainEntityOfPage": "https://anas.masar-up.com/projects/erpnext-case-management/",
+    "about": [
+        "Information Management",
+        "Case Management",
+        "Frappe",
+        "ERPNext"
+    ]
+}</script></head>
+<body class="case-study enterprise-case enterprise-case-v2 web-document">
+  <a class="skip-link" href="#case-main">Skip to content</a>
+
+  <header class="case-header">
+    <div class="case-container case-nav">
+      <a class="case-brand" href="../../index.html" aria-label="Anas Al-Najjar home">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span><strong>Anas Al-Najjar</strong><small>Operational data systems</small></span>
+      </a>
+      <nav aria-label="Case study navigation">
+        <a href="../../index.html#systems">Back to portfolio</a>
+        <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+        <a class="nav-download" href="../../assets/docs/ERPNext_Case_Study_EN.pdf" download>Download English PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="case-main">
+    <article>
+      <header class="enterprise-hero">
+        <div class="case-container enterprise-hero-grid">
+          <div class="enterprise-hero-copy">
+            <p class="case-eyebrow">Enterprise system case study</p>
+            <h1>Case Management Information System</h1>
+            <p class="enterprise-deck">I designed and delivered a Frappe/ERPNext case-management system that connected child, household, assessment, service and follow-up records on a local network.</p>
+            <dl class="enterprise-role">
+              <div><dt>Role</dt><dd>System architecture, data model, Frappe customization, deployment and user support</dd></div>
+              <div><dt>Deployment</dt><dd>Local network deployment</dd></div>
+            </dl>
+          </div>
+          <div class="enterprise-hero-visual">
+            <figure class="enterprise-figure hero-figure"><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-01-centralized-child-registry.png" alt="Central child registry" loading="lazy"></div><figcaption><strong>Central child registry</strong><p>Child and case records in one searchable registry. Personal fields are masked.</p></figcaption></figure>          </div>
+        </div>
+      </header>
+
+      <section class="enterprise-metrics" aria-label="Project metrics">
+        <div class="case-container metric-row">
+                      <div class="metric"><strong dir="ltr">10,409</strong><span>child records in the implemented system</span></div>
+                      <div class="metric"><strong dir="ltr">~40</strong><span>case managers trained and supported</span></div>
+                  </div>
+      </section>
+
+      <section class="enterprise-section enterprise-background">
+        <div class="case-container enterprise-prose-grid">
+          <h2>Project background</h2>
+          <div class="enterprise-prose">
+            <p>The case-management team was working across Al-Yaseer, KoBo and Excel. Child details, household links, assessments, documents and follow-up were distributed across different files and tools.</p><p>The system needed to preserve familiar forms and Arabic terminology while giving case managers one record they could search, update and report from.</p>          </div>
+        </div>
+      </section>
+
+      <section class="enterprise-section enterprise-architecture">
+        <div class="case-container">
+          <div class="enterprise-prose-grid enterprise-on-dark">
+            <h2>Architecture and design decisions</h2>
+            <div class="enterprise-prose"><p>I modelled the system around three linked records: child, household and case. The case record brought assessment, protection, plan, visits, referrals and related information into one working profile.</p><p>Case plans used linked tables for goals, required actions, service providers and dates. Attachments and activity history stayed with the record, while reports and dashboards read from the same structured database.</p><p>I chose Frappe/ERPNext because it let me build connected records and forms quickly while relying on mature user management, permissions, reporting and change history. Its open-source, self-hosted model reduced cost and cloud dependence, while my familiarity with the platform and its documentation made it practical to extend as requirements evolved.</p></div>
+          </div>
+          <div class="enterprise-flow" role="img" aria-label="Architecture and design decisions">
+                          <div class="enterprise-flow-node"><span>01</span><h3>Source records</h3><p>Al-Yaseer, KoBo and Excel-based records</p></div>
+              <i aria-hidden="true"></i>                          <div class="enterprise-flow-node"><span>02</span><h3>Core records</h3><p>Child, household and linked case information</p></div>
+              <i aria-hidden="true"></i>                          <div class="enterprise-flow-node"><span>03</span><h3>Case work</h3><p>Assessments, plans, services, visits and referrals</p></div>
+              <i aria-hidden="true"></i>                          <div class="enterprise-flow-node"><span>04</span><h3>Quality and access</h3><p>Validation, duplicate alerts, access roles and history</p></div>
+              <i aria-hidden="true"></i>                          <div class="enterprise-flow-node"><span>05</span><h3>Reporting and archive</h3><p>Search, follow-up, reports, dashboards and archives</p></div>
+                                    </div>
+          <div class="architecture-screens">
+            <figure class="enterprise-figure portrait-figure"><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-02-integrated-case-profile.png" alt="Linked case record" loading="lazy"></div><figcaption><strong>Linked case record</strong><p>Child, household, assessment and case data within one record.</p></figcaption></figure>            <figure class="enterprise-figure "><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-03-case-plan-interventions.png" alt="Case plan and required services" loading="lazy"></div><figcaption><strong>Case plan and required services</strong><p>Plan goals, required actions, providers and dates stored with the case.</p></figcaption></figure>          </div>
+        </div>
+      </section>
+
+      <section class="enterprise-section enterprise-inside">
+        <div class="case-container">
+          <div class="enterprise-prose-grid">
+            <h2>Inside the system</h2>
+            <div class="enterprise-prose"><p>The interface was customized around the team&#039;s forms, terminology and review process.</p></div>
+          </div>
+          <div class="feature-rows">
+                          <section class="feature-row ">
+                <div class="feature-copy"><h3>Validation and duplicate detection</h3><p>Required fields and form checks were combined with duplicate alerts. The report view shown here flags repeated national IDs across child records during operational review.</p></div>
+                <figure class="enterprise-figure "><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-04-data-quality-validation.png" alt="Duplicate detection in the report view" loading="lazy"></div></figure>              </section>
+                          <section class="feature-row feature-row-reverse">
+                <div class="feature-copy"><h3>Permissions by role</h3><p>Frappe&#039;s permission manager was configured by document type and role, separating read and write access for case-management functions.</p></div>
+                <figure class="enterprise-figure portrait-figure"><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-05-role-based-permissions.png" alt="Role-based permissions" loading="lazy"></div></figure>              </section>
+                          <section class="feature-row ">
+                <div class="feature-copy"><h3>Reports and dashboards</h3><p>Custom report views added filters for assignment, case manager and location. The dashboard summarized records from the same working database.</p></div>
+                <figure class="enterprise-figure "><div class="enterprise-figure-frame"><img src="../../assets/case-studies/erpnext-case-management/figure-06-operational-dashboard.png" alt="Operational dashboard" loading="lazy"></div></figure>              </section>
+                      </div>
+        </div>
+      </section>
+
+      <section class="enterprise-section enterprise-implementation">
+        <div class="case-container enterprise-prose-grid">
+          <div><h2>Implementation and deployment</h2><p class="enterprise-section-intro">I handled the technical work from workflow mapping through rollout and day-to-day support.</p></div>
+          <ol class="enterprise-steps">
+                          <li><span>01</span><div><h3>Workflow and data model</h3><p>Reviewed the existing forms, field names, record relationships and reporting needs, then designed the child, household and case structure.</p></div></li>
+                          <li><span>02</span><div><h3>Frappe customization</h3><p>Built the working forms, Arabic fields, linked tables, validation rules, duplicate alerts, reports and dashboards.</p></div></li>
+                          <li><span>03</span><div><h3>Local deployment</h3><p>Deployed the system on the local network, configured fixed-IP and device access, and supported backups and archiving.</p></div></li>
+                          <li><span>04</span><div><h3>Rollout and support</h3><p>Trained approximately 40 case managers, resolved day-to-day issues and refined forms and reports from operational feedback.</p></div></li>
+                      </ol>
+        </div>
+      </section>
+
+      <section class="enterprise-section enterprise-outcome-section">
+        <div class="case-container enterprise-prose-grid">
+          <h2>Project outcomes</h2>
+          <div class="enterprise-prose enterprise-outcome-copy"><p>By rollout, 10,409 child records were available in one searchable system, and approximately 40 case managers had been trained and supported.</p><p>The project delivered a maintainable local system for day-to-day case work and management reporting.</p></div>
+        </div>
+      </section>
+
+      <section class="enterprise-section enterprise-stack">
+        <div class="case-container enterprise-stack-grid">
+          <h2>Technology stack</h2>
+          <ul><li>Frappe Framework</li><li>ERPNext</li><li>Python</li><li>MariaDB</li></ul>
+          <div class="case-actions">
+            <a class="button-primary" href="../../assets/docs/ERPNext_Case_Study_EN.pdf" download>Download English PDF</a>
+            <a class="button-secondary" href="../../index.html#systems">Back to portfolio</a>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="case-footer">
+    <div class="case-container"><strong>Anas Al-Najjar</strong><span>Enterprise system case study by Anas Al-Najjar.</span><a href="https://anas.masar-up.com/projects/erpnext-case-management/">https://anas.masar-up.com/projects/erpnext-case-management/</a></div>
+  </footer>
+</body>
+</html>

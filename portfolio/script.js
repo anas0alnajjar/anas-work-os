@@ -295,6 +295,10 @@ function applyLanguage(language) {
     element.textContent = element.dataset[activeLanguage];
   });
 
+  document.querySelectorAll('[data-href-en][data-href-ar]').forEach((element) => {
+    element.setAttribute('href', element.dataset[`href${isArabic ? 'Ar' : 'En'}`]);
+  });
+
   if (langButton) {
     langButton.textContent = isArabic ? 'English' : 'العربية';
     langButton.setAttribute('aria-label', isArabic ? 'Switch to English' : 'التبديل إلى العربية');

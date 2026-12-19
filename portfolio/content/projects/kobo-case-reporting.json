@@ -1,0 +1,220 @@
+{
+  "slug": "kobo-case-reporting",
+  "status": "implemented",
+  "pdf": {
+    "enabled": true,
+    "author": "Anas Al-Najjar",
+    "filename_en": "KoBo_Case_Reporting_EN.pdf",
+    "filename_ar": "KoBo_Case_Reporting_AR.pdf"
+  },
+  "urls": {
+    "en": "https://anas.masar-up.com/projects/kobo-case-reporting/",
+    "ar": "https://anas.masar-up.com/projects/kobo-case-reporting/ar/"
+  },
+  "topics": [
+    "Information management",
+    "Data engineering",
+    "KoBoToolbox",
+    "Case reporting",
+    "Power BI"
+  ],
+  "evidence_ledger": [
+    "KoBo pp. 1–8: approximate volume across automation workflows, incremental attachment retrieval, changes, validation and PHP reporting.",
+    "Reporting pp. 1–8: training materials, Excel inputs, Python reports. Page 6 shows the individual report despite the swapped captions on pages 5 and 6.",
+    "Reporting pp. 9–10: historical dashboard counts only. Do not combine these with submission volume or interpret staffing as training attendance."
+  ],
+  "metrics": [
+    {
+      "value": "~3,000",
+      "label": {
+        "en": "records processed across KoBo and Python workflows",
+        "ar": "سجل عالجته بأدوات KoBo وPython"
+      }
+    },
+    {
+      "value": "1,811",
+      "label": {
+        "en": "cases in the historical Power BI dashboard",
+        "ar": "حالة شملتها المتابعة عبر Power BI"
+      }
+    },
+    {
+      "value": "1,706",
+      "label": {
+        "en": "families represented in that dashboard",
+        "ar": "أسرة ضمن فترة المتابعة نفسها"
+      }
+    },
+    {
+      "value": "40",
+      "label": {
+        "en": "case managers on the programme team",
+        "ar": "مدير حالة ضمن فريق البرنامج"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "en": "supervisors on the same team",
+        "ar": "مشرفين ضمن الفريق نفسه"
+      }
+    }
+  ],
+  "screenshots": {
+    "referrals": {
+      "file": "referrals.jpg",
+      "width": 2048,
+      "height": 1168,
+      "en": {
+        "alt": "Power BI charts grouped by referral type, completion status and contact method",
+        "caption": "Referrals during a selected period in the programme’s Power BI dashboard."
+      },
+      "ar": {
+        "alt": "رسوم توضح أنواع الإحالات وحالة إنجازها وطريقة التواصل",
+        "caption": "الإحالات خلال فترة محددة من عمل البرنامج، كما ظهرت في لوحة Power BI."
+      }
+    },
+    "validation": {
+      "file": "validation.png",
+      "width": 1360,
+      "height": 768,
+      "en": {
+        "alt": "Excel results showing a missing submission ID and an unsupported or missing status",
+        "caption": "Sample data: two rows need correction before the next run."
+      },
+      "ar": {
+        "alt": "نتائج في Excel توضّح غياب معرّف إحدى الاستمارات ومشكلة في حالة التحقّق لأخرى",
+        "caption": "بيانات تجريبية: صفّان يحتاجان إلى تصحيح قبل إعادة المحاولة."
+      }
+    },
+    "report": {
+      "file": "case-report.png",
+      "width": 1360,
+      "height": 607,
+      "en": {
+        "alt": "Individual case report with visit dates alongside social, economic and health updates",
+        "caption": "Sample data: two visits appear under the same case code."
+      },
+      "ar": {
+        "alt": "تقرير حالة يربط المستجدات الاجتماعية والاقتصادية والصحية بتاريخ كل زيارة",
+        "caption": "بيانات تجريبية: زيارتان تحت رمز حالة واحد."
+      }
+    }
+  },
+  "stack": [
+    "KoBoToolbox API",
+    "Python · Pandas · OpenPyXL",
+    "Excel",
+    "ReportLab · Pillow",
+    "PHP · TCPDF",
+    "SQL",
+    "Telegram Bot API",
+    "Power BI"
+  ],
+  "locales": {
+    "en": {
+      "meta_title": "KoBo Field Data Automation & Case Reporting | Anas Al-Najjar",
+      "meta_description": "How I used Python to track changes in KoBo submissions, turn field visits into individual case reports and support supervision with Power BI.",
+      "language_label": "العربية",
+      "back_label": "Back to selected systems",
+      "download_label": "Download PDF",
+      "document_note": "Information management and data engineering",
+      "eyebrow": "Humanitarian case management",
+      "title": "From Field Visits to Case Reports",
+      "subtitle": "Data engineering, automation and operational reporting for humanitarian case management.",
+      "cover": "referrals",
+      "story": [
+        {
+          "title": "Two identifiers, two different jobs",
+          "paragraphs": [
+            "A family could have several visits on record. I used the KoBo submission ID to keep track of which forms I had processed, and the case code to bring related visits together.",
+            "For attachments, my Python script saved the last processed ID and requested only newer submissions from the KoBoToolbox API on the next run. It retried failed downloads, filed images by case or household and combined related images into a single PDF."
+          ]
+        },
+        {
+          "title": "What changed in the field?",
+          "figure": "validation",
+          "paragraphs": [
+            "I matched incoming forms to the Excel register by case code. Before updating a field, I logged its previous and new values alongside the submission ID and time. I set unmatched forms aside for review.",
+            "For bulk validation, I checked each submission ID and requested status before sending the update to KoBo. The results showed which rows failed and why."
+          ]
+        },
+        {
+          "title": "Writing a useful case note",
+          "paragraphs": [
+            "The quality of a report depended on what the case manager recorded during a visit. I designed practical exercises around a case assessment: identify the observation behind a finding, turn a need into a measurable objective and explain how to follow up in the service plan.",
+            "I also defined the fields required in Excel so each update could be traced to a case, a visit date and the responsible team."
+          ]
+        },
+        {
+          "title": "One report per case",
+          "figure": "report",
+          "paragraphs": [
+            "I used Python and Pandas to group Excel rows by case code. Each PDF listed dated updates under four headings: social circumstances, economic conditions, health and mental health, and education and communication.",
+            "I organised the files by supervisor and case manager. For team reviews, I also generated a summary showing how often each area had been updated for each case."
+          ]
+        },
+        {
+          "title": "What supervisors and managers saw",
+          "paragraphs": [
+            "For recurring reports, I built a PHP service that read KoBo submissions and counted visits by case manager. I used roles stored in SQL to limit each supervisor’s report to their assigned cases. Daily PDFs went out through Telegram and monthly summaries by email.",
+            "In Power BI, I tracked workloads, visits and referrals across a team of 40 case managers and five supervisors. Filtering by date let me compare visit counts and see which referrals were still pending."
+          ]
+        }
+      ],
+      "stack_title": "Tools and platforms"
+    },
+    "ar": {
+      "meta_title": "أتمتة بيانات KoBo وتقارير الحالات | أنس النجار",
+      "meta_description": "كيف استخدمت Python لتتبّع التعديلات في بيانات KoBo وجمع زيارات كل حالة في تقرير واحد، وتابعت عمل الفريق والإحالات عبر Power BI.",
+      "language_label": "English",
+      "back_label": "العودة إلى الأنظمة المختارة",
+      "download_label": "تنزيل PDF",
+      "document_note": "إدارة المعلومات وهندسة البيانات",
+      "eyebrow": "إدارة الحالات في العمل الإنساني",
+      "title": "من الزيارة الميدانية إلى تقرير الحالة",
+      "subtitle": "هندسة البيانات والأتمتة وإعداد التقارير التشغيلية في برامج إدارة الحالات بالقطاع الإنساني.",
+      "cover": "referrals",
+      "story": [
+        {
+          "title": "لماذا استخدمت معرّفين؟",
+          "paragraphs": [
+            "قد يزور الفريق الأسرة نفسها أكثر من مرة. استخدمت معرّف الاستمارة في KoBo لمعرفة أين توقفت المعالجة، ورمز الحالة لجمع الزيارات المرتبطة بها.",
+            "عند تنزيل المرفقات، يحفظ برنامج Python معرّف آخر استمارة عالجها، وفي المرة التالية يطلب من KoBoToolbox الاستمارات الأحدث فقط. وإذا تعذّر تنزيل مرفق، يعيد المحاولة. ثم يرتّب الصور في مجلدات حسب رمز الحالة أو الأسرة ويجمع الصور المرتبطة بكل ملف في مستند PDF واحد."
+          ]
+        },
+        {
+          "title": "تتبّع التعديلات ومراجعة الأخطاء",
+          "figure": "validation",
+          "paragraphs": [
+            "طابقت الاستمارات الواردة مع سجل Excel باستخدام رمز الحالة. وقبل تعديل أي حقل، سجّلت قيمته السابقة والجديدة مع معرّف الاستمارة ووقت إرسالها. وخصّصت قائمة منفصلة لمراجعة الاستمارات التي لم أجد لها حالة مطابقة.",
+            "عند تحديث حالة التحقّق لمجموعة من الاستمارات دفعة واحدة، فحصت معرّف كل استمارة والحالة المطلوبة قبل إرسال التحديث إلى KoBo. وأظهر تقرير التنفيذ الصفوف التي تعذّر تحديثها وسبب كل خطأ."
+          ]
+        },
+        {
+          "title": "ما الذي يدوّنه مدير الحالة؟",
+          "paragraphs": [
+            "بدأتُ من الملاحظات التي يكتبها مدير الحالة أثناء الزيارة. صمّمت تمارين عملية على تقييم الحالات، يحدّد فيها المتدرّب الملاحظة التي استند إليها في تقييمه، ثم يصوغ هدفاً قابلاً للقياس انطلاقاً من احتياج محدّد، ويبيّن في خطة الخدمات كيف سيتابع التقدّم.",
+            "وحدّدت الحقول اللازمة في Excel لربط كل مستجد برمز الحالة وتاريخ الزيارة والفريق المسؤول عنها."
+          ]
+        },
+        {
+          "title": "تقرير واحد لكل حالة",
+          "figure": "report",
+          "paragraphs": [
+            "استخدمت Python ومكتبة Pandas لتجميع صفوف Excel حسب رمز الحالة. وفي تقرير كل حالة، رتّبت المستجدات بحسب تاريخ الزيارة ضمن أربعة مجالات: الوضع الاجتماعي، والوضع الاقتصادي، والصحة الجسدية والنفسية، والتعليم والتواصل.",
+            "نظّمت ملفات PDF في مجلدات بحسب المشرف ثم مدير الحالة. ولمراجعة عمل الفريق، أعددت ملخّصاً يبيّن عدد التحديثات في كل مجال لكل حالة."
+          ]
+        },
+        {
+          "title": "متابعة الزيارات والإحالات",
+          "paragraphs": [
+            "للتقارير الدورية، طوّرت خدمة بلغة PHP تقرأ استمارات KoBo وتحسب عدد الزيارات لكل مدير حالة. اعتمدت على الأدوار المحفوظة في قاعدة البيانات ليقتصر تقرير كل مشرف على الحالات المسندة إليه. وضبطت الخدمة لترسل التقارير اليومية عبر Telegram والملخّصات الشهرية بالبريد الإلكتروني.",
+            "استخدمت Power BI لمتابعة توزيع العمل والزيارات والإحالات ضمن فريق يضمّ 40 مدير حالة و5 مشرفين. وباختيار فترة محدّدة، كنت أقارن أعداد الزيارات وأراجع الإحالات التي ما زالت قيد المتابعة."
+          ]
+        }
+      ],
+      "stack_title": "الأدوات والمنصات"
+    }
+  }
+}

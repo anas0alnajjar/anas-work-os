@@ -1,0 +1,76 @@
+/* Offline print layout only. No changes to the responsive web stylesheet. */
+@page { size: A4; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { --ink:#002347; --blue:#006da4; --rule:#c5d6e0;
+  color:#243c51; font:11pt/1.43 "Segoe UI",sans-serif; print-color-adjust:exact; }
+[lang=ar] body { font:11.5pt/1.62 "Segoe UI",sans-serif }
+.sheet { position:relative; width:210mm; height:296.8mm; padding:23mm 16mm 19mm; break-after:page }
+.sheet:last-child { break-after:auto }
+.paper { display:flex; flex-direction:column; justify-content:space-between; height:100%; gap:4mm }
+.paper > * { flex:none }
+.byline,.source { position:absolute; inset-inline:16mm; display:flex; align-items:center;
+  font:9.5pt "Segoe UI"; border-color:var(--rule) }
+.byline { top:9mm; justify-content:space-between; padding-bottom:3mm; border-bottom:1pt solid var(--ink) }
+.source { bottom:6mm; padding-top:2.5mm; border-top:0.6pt solid var(--rule) }
+a { color:var(--blue); text-decoration:none; unicode-bidi:isolate; direction:ltr }
+.byline a:first-child { color:var(--ink); font-size:11pt; font-weight:bold; direction:inherit }
+h1,h2,h3,dt,strong { color:var(--ink); line-height:1.2 }
+h1 { font-size:25pt; letter-spacing:-.7pt; margin:1.6mm 0 3mm }
+h2 { font-size:17pt; margin-bottom:2mm }
+h3 { font-size:12pt; margin-bottom:1mm }
+[dir=rtl] :is(h1,h2,h3,strong) { letter-spacing:0; line-height:1.36 }
+p+p { margin-top:2mm }
+.case-eyebrow,.client-questions span { font-size:10pt; font-weight:bold; color:var(--blue) }
+.enterprise-deck,.client-deck { font-size:1.09em }
+dl { margin-top:4mm; font-size:10pt }
+dl div { display:flex; gap:3mm }
+dt { flex:0 0 26mm; font-weight:bold; line-height:inherit }
+.metric-row,.client-live-metrics,.client-data-metrics { display:flex; padding:3.5mm 0;
+  border-block:1px solid var(--rule); gap:5mm }
+:is(.metric-row,.client-live-metrics,.client-data-metrics) > div { flex:1; font-size:9.6pt }
+strong[dir] { display:block; font-size:19pt; color:var(--blue); text-align:match-parent }
+[dir=rtl] strong[dir] { text-align:right }
+img { display:block; height:auto; width:100%; object-fit:contain; border:0.5pt solid #dce5eb }
+figcaption { font-size:9.2pt; color:#405b72; line-height:1.35; margin-top:1.6mm }
+[dir=rtl] figcaption { line-height:1.55 }
+.pair,.client-questions,.architecture-screens { display:grid; grid-template-columns:1fr 1fr; gap:6mm; align-items:start }
+.stack { border-top:1px solid var(--rule); padding-top:3mm }
+.stack h2 { font-size:12pt }
+.stack ul { display:flex; flex-wrap:wrap; gap:1.5mm 4mm; font-size:10pt; list-style:none }
+.stack li { direction:ltr; unicode-bidi:isolate }
+.client-flow,.enterprise-flow { display:grid; gap:3mm; grid-template-columns:repeat(3,1fr); font-size:9.6pt }
+:is(.client-flow,.enterprise-flow) > div { padding:2mm 0; border-top:1.6pt solid var(--blue) }
+.client-flow strong { display:block; margin-bottom:1mm }
+
+.erp-open .pair { grid-template-columns: 1fr 2fr }
+.erp-open .enterprise-deck { font-size:14pt }
+.erp-open dl { font-size:11pt; margin-top:5mm }
+.erp-open .metric-row { padding-block:5mm }
+.enterprise-flow { grid-template-columns:repeat(5,1fr); font-size:9pt }
+.enterprise-flow h3 { font-size:10pt }
+.enterprise-flow span,.enterprise-flow i { display:none }
+.architecture-screens { grid-template-columns: 1fr 2.4fr }
+.erp-controls .pair { grid-template-columns: 1.8fr 1fr }
+.erp-controls .controls { font-size:12pt }
+.controls figure { margin-block:7mm }
+.erp-delivery .pair { grid-template-columns: 1fr 2fr }
+.enterprise-steps { list-style:none; margin-top:4mm; display:grid; gap:3mm }
+.enterprise-steps li { display:flex; gap:4mm; border-top:1px solid var(--rule); padding-top:2mm }
+.enterprise-steps span { color:var(--blue); font-weight:bold }
+.lab-ops .pair { grid-template-columns:1.35fr 1fr }
+.operations-visuals { display:grid; grid-template-columns:1fr 1fr; gap:4mm }
+.operations-dashboard { grid-column:1/-1 }
+.operations-dashboard img { max-height:83mm }
+.operations-phone img,.operations-pass img { max-height:65mm }
+.client-live-figure { width:140mm; align-self:center }
+.client-questions h3 { font-size:11pt; margin-top:1.5mm }
+.client-questions ul { padding-inline-start:5mm; font-size:10pt }
+.lab-results figure { width:136mm; align-self:center }
+.field-open figure { width:106mm; margin:3mm auto 0 }
+.field-open,.field-results { font-size:10.5pt; line-height:1.39 }
+[dir=rtl] :is(.field-open,.field-results) { font-size:11pt; line-height:1.46 }
+.field-open h2,.field-results h2 { font-size:15pt }
+.field-open .paper,.field-results .paper { gap:3mm }
+.field-open .metric-row > div { font-size:9pt }
+.field-results .story-figure { width:120mm; margin:3mm auto 0 }
+.field-results .paper > figure { width:121mm; margin:0 auto }

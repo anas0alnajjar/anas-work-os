@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How I used Python to track changes in KoBo submissions, turn field visits into individual case reports and support supervision with Power BI.">
+  <meta name="author" content="Anas Al-Najjar">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#002347">
+  <meta property="og:title" content="KoBo Field Data Automation &amp; Case Reporting | Anas Al-Najjar">
+  <meta property="og:description" content="How I used Python to track changes in KoBo submissions, turn field visits into individual case reports and support supervision with Power BI.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <meta property="og:image" content="https://anas.masar-up.com/assets/img/og-banner-v2.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SY">
+  <link rel="canonical" href="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <link rel="alternate" hreflang="en" href="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <link rel="alternate" hreflang="ar" href="https://anas.masar-up.com/projects/kobo-case-reporting/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://anas.masar-up.com/projects/kobo-case-reporting/">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/case-study.css">
+  <title>KoBo Field Data Automation &amp; Case Reporting | Anas Al-Najjar</title>
+    <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "From Field Visits to Case Reports",
+    "description": "How I used Python to track changes in KoBo submissions, turn field visits into individual case reports and support supervision with Power BI.",
+    "inLanguage": "en",
+    "author": {
+        "@type": "Person",
+        "name": "Anas Al-Najjar",
+        "url": "https://anas.masar-up.com/"
+    },
+    "mainEntityOfPage": "https://anas.masar-up.com/projects/kobo-case-reporting/",
+    "isPartOf": {
+        "@type": "WebSite",
+        "name": "Anas Al-Najjar",
+        "url": "https://anas.masar-up.com/"
+    },
+    "about": [
+        "Information management",
+        "Data engineering",
+        "KoBoToolbox",
+        "Case reporting",
+        "Power BI"
+    ]
+}</script>
+  </head>
+<body class="case-study case-story web-document">
+  <a class="skip-link" href="#case-main">Skip to content</a>
+
+  <header class="case-header">
+    <div class="case-container case-nav">
+      <a class="case-brand" href="../../index.html" aria-label="Anas Al-Najjar home">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span><strong>Anas Al-Najjar</strong><small>Operational data systems</small></span>
+      </a>
+      <nav aria-label="Case study navigation">
+        <a href="../../index.html#systems">Back to selected systems</a>
+        <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+        <a class="nav-download" href="../../assets/docs/KoBo_Case_Reporting_EN.pdf" download>Download PDF</a>      </nav>
+    </div>
+  </header>
+
+  <main id="case-main">
+    <article>
+                  <header class="client-hero">
+        <div class="case-container client-hero-grid">
+          <div class="client-hero-copy">
+            <p class="case-eyebrow">Humanitarian case management</p>
+            <h1>From Field Visits to Case Reports</h1>
+            <p class="client-deck">Data engineering, automation and operational reporting for humanitarian case management.</p>
+          </div>
+                    <figure class="story-figure">
+            <a href="../../assets/case-studies/kobo-case-reporting/referrals.jpg"><img src="../../assets/case-studies/kobo-case-reporting/referrals.jpg" width="2048" height="1168" loading="eager" alt="Power BI charts grouped by referral type, completion status and contact method"></a>
+            <figcaption>Referrals during a selected period in the programme’s Power BI dashboard.</figcaption>
+          </figure>
+                  </div>
+      </header>
+            <section class="evidence-strip" aria-label="Scale of work">
+        <div class="case-container metric-row">
+                      <div class="metric">
+              <strong dir="ltr">~3,000</strong>
+              <span>records processed across KoBo and Python workflows</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">1,811</strong>
+              <span>cases in the historical Power BI dashboard</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">1,706</strong>
+              <span>families represented in that dashboard</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">40</strong>
+              <span>case managers on the programme team</span>
+            </div>
+                      <div class="metric">
+              <strong dir="ltr">5</strong>
+              <span>supervisors on the same team</span>
+            </div>
+                  </div>
+      </section>
+
+                    <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>Two identifiers, two different jobs</h2>
+            <div><p>A family could have several visits on record. I used the KoBo submission ID to keep track of which forms I had processed, and the case code to bring related visits together.</p><p>For attachments, my Python script saved the last processed ID and requested only newer submissions from the KoBoToolbox API on the next run. It retried failed downloads, filed images by case or household and combined related images into a single PDF.</p></div>
+                      </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-context-grid">
+                        <div class="client-prose">
+              <h2>What changed in the field?</h2>
+              <p>I matched incoming forms to the Excel register by case code. Before updating a field, I logged its previous and new values alongside the submission ID and time. I set unmatched forms aside for review.</p><p>For bulk validation, I checked each submission ID and requested status before sending the update to KoBo. The results showed which rows failed and why.</p>            </div>
+                      <figure class="story-figure">
+            <a href="../../assets/case-studies/kobo-case-reporting/validation.png"><img src="../../assets/case-studies/kobo-case-reporting/validation.png" width="1360" height="768" loading="lazy" alt="Excel results showing a missing submission ID and an unsupported or missing status"></a>
+            <figcaption>Sample data: two rows need correction before the next run.</figcaption>
+          </figure>
+                                </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>Writing a useful case note</h2>
+            <div><p>The quality of a report depended on what the case manager recorded during a visit. I designed practical exercises around a case assessment: identify the observation behind a finding, turn a need into a measurable objective and explain how to follow up in the service plan.</p><p>I also defined the fields required in Excel so each update could be traced to a case, a visit date and the responsible team.</p></div>
+                      </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-context-grid">
+                        <div class="client-prose">
+              <h2>One report per case</h2>
+              <p>I used Python and Pandas to group Excel rows by case code. Each PDF listed dated updates under four headings: social circumstances, economic conditions, health and mental health, and education and communication.</p><p>I organised the files by supervisor and case manager. For team reviews, I also generated a summary showing how often each area had been updated for each case.</p>            </div>
+                      <figure class="story-figure">
+            <a href="../../assets/case-studies/kobo-case-reporting/case-report.png"><img src="../../assets/case-studies/kobo-case-reporting/case-report.png" width="1360" height="607" loading="lazy" alt="Individual case report with visit dates alongside social, economic and health updates"></a>
+            <figcaption>Sample data: two visits appear under the same case code.</figcaption>
+          </figure>
+                                </div>
+        </section>
+              <section class="client-section">
+          <div class="case-container client-heading">
+                        <h2>What supervisors and managers saw</h2>
+            <div><p>For recurring reports, I built a PHP service that read KoBo submissions and counted visits by case manager. I used roles stored in SQL to limit each supervisor’s report to their assigned cases. Daily PDFs went out through Telegram and monthly summaries by email.</p><p>In Power BI, I tracked workloads, visits and referrals across a team of 40 case managers and five supervisors. Filtering by date let me compare visit counts and see which referrals were still pending.</p></div>
+                      </div>
+        </section>
+            <section class="client-section enterprise-stack">
+        <div class="case-container client-stack-grid">
+          <h2>Tools and platforms</h2>
+          <ul><li><bdi dir="ltr">KoBoToolbox API</bdi></li><li><bdi dir="ltr">Python · Pandas · OpenPyXL</bdi></li><li><bdi dir="ltr">Excel</bdi></li><li><bdi dir="ltr">ReportLab · Pillow</bdi></li><li><bdi dir="ltr">PHP · TCPDF</bdi></li><li><bdi dir="ltr">SQL</bdi></li><li><bdi dir="ltr">Telegram Bot API</bdi></li><li><bdi dir="ltr">Power BI</bdi></li></ul>
+          <div class="case-actions">
+            <a class="button-secondary" href="../../assets/docs/KoBo_Case_Reporting_EN.pdf" download>Download PDF</a>            <a class="button-primary" href="../../index.html#systems">Back to selected systems</a>
+          </div>
+        </div>
+      </section>
+          </article>
+  </main>
+
+  <footer class="case-footer">
+    <div class="case-container"><strong>Anas Al-Najjar</strong><span>Information management and data engineering</span><a href="https://anas.masar-up.com/projects/kobo-case-reporting/">https://anas.masar-up.com/projects/kobo-case-reporting/</a></div>
+  </footer>
+
+  </body>
+</html>

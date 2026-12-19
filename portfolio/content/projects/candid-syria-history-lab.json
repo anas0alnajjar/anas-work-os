@@ -1,0 +1,589 @@
+{
+  "schema_version": 1,
+  "id": "candid-syria-history-lab",
+  "slug": "candid-syria-history-lab",
+  "status": "completed-international-project-engagement",
+  "platform": "EventFlow · KoBoToolbox · Data Operations",
+  "template": "client-engagement",
+  "privacy": {
+    "classification": "public-authorized-redacted",
+    "handling": {
+      "en": "Only authorized project photographs and synthetic or non-identifying system visuals are published. Participant lists, contact details, QR credentials, individual responses and internal reports are excluded.",
+      "ar": "تُنشر فقط صور المشروع المصرح بها ومرئيات النظام الاصطناعية أو غير القابلة للتعريف. تُستبعد قوائم المشاركين وبيانات الاتصال وبيانات اعتماد QR والاستجابات الفردية والتقارير الداخلية."
+    }
+  },
+  "urls": {
+    "en": "https://anas.masar-up.com/projects/candid-syria-history-lab/",
+    "ar": "https://anas.masar-up.com/projects/candid-syria-history-lab/ar/"
+  },
+  "pdf": {
+    "enabled": true,
+    "filename_en": "Candid_Syria_History_Lab_EN.pdf",
+    "filename_ar": "Candid_Syria_History_Lab_AR.pdf",
+    "author": "Anas Al-Najjar",
+    "subject": "Case study: digital registration, data and event support for Syria History Lab – Damascus",
+    "keywords": [
+      "information management",
+      "event operations",
+      "EventFlow",
+      "KoBoToolbox",
+      "monitoring and evaluation"
+    ]
+  },
+  "links": [
+    {
+      "url": "https://eventflow.masar-up.com/",
+      "label": {
+        "en": "View EventFlow",
+        "ar": "عرض EventFlow"
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "value": "75",
+      "label": {
+        "en": "records in the event register",
+        "ar": "سجلاً في سجل الفعالية"
+      },
+      "evidence": "Validated event workbook, attendance summary",
+      "qualification": "Includes 62 participants and 13 organizing-team records."
+    },
+    {
+      "value": "58",
+      "label": {
+        "en": "unique attendees across both days",
+        "ar": "حضوراً فريداً خلال يومي الفعالية"
+      },
+      "evidence": "EventFlow attendance export and validated event workbook",
+      "qualification": "Unique attendance count across 9–10 December 2026."
+    },
+    {
+      "value": "33",
+      "label": {
+        "en": "matched pre/post assessment pairs",
+        "ar": "زوجاً متطابقاً من التقييم القبلي والبعدي"
+      },
+      "evidence": "Validated KoBo assessment dataset",
+      "qualification": "Matched records only; no causal impact claim is made."
+    }
+  ],
+  "architecture": [
+    {
+      "key": "registry",
+      "index": "01",
+      "title": {"en": "Controlled register", "ar": "سجل منضبط"},
+      "detail": {"en": "Approved participant and organizing-team records", "ar": "سجلات المشاركين وفريق التنظيم المعتمدة"}
+    },
+    {
+      "key": "communications",
+      "index": "02",
+      "title": {"en": "Invitations and passes", "ar": "الدعوات والبطاقات"},
+      "detail": {"en": "EventFlow QR passes and consent-based WhatsApp delivery", "ar": "بطاقات QR عبر EventFlow وإرسال واتساب قائم على الموافقة"}
+    },
+    {
+      "key": "attendance",
+      "index": "03",
+      "title": {"en": "Event reception", "ar": "استقبال الفعالية"},
+      "detail": {"en": "QR check-in, check-out and live attendance control", "ar": "تسجيل الدخول والخروج عبر QR وضبط الحضور المباشر"}
+    },
+    {
+      "key": "live-engagement",
+      "index": "04",
+      "title": {"en": "EventFlow Live", "ar": "EventFlow Live"},
+      "detail": {"en": "Presenter-led questions and real-time audience responses", "ar": "أسئلة يقودها المقدم واستجابات جمهور لحظية"}
+    },
+    {
+      "key": "assessment",
+      "index": "05",
+      "title": {"en": "KoBo data collection", "ar": "جمع البيانات عبر KoBo"},
+      "detail": {"en": "Pre/post assessment and participant feedback", "ar": "التقييم القبلي والبعدي وملاحظات المشاركين"}
+    },
+    {
+      "key": "reporting",
+      "index": "06",
+      "title": {"en": "Validation and reporting", "ar": "التحقق والتقارير"},
+      "detail": {"en": "Reconciled datasets, dashboards and structured handover", "ar": "بيانات متطابقة ولوحات متابعة وتسليم منظم"}
+    }
+  ],
+  "screenshots": [
+    {
+      "number": 1,
+      "file": "figure-01-live-check-in.webp",
+      "title": {"en": "QR check-in in operation", "ar": "تشغيل تسجيل الحضور عبر QR"},
+      "caption": {"en": "QR check-in during Syria History Lab in Damascus.", "ar": "تسجيل الحضور عبر QR خلال ورشة مختبر التاريخ السوري في دمشق."},
+      "orientation": "landscape",
+      "kind": "photo"
+    },
+    {
+      "number": 2,
+      "file": "figure-02-operations-desk.webp",
+      "title": {"en": "Event operations desk", "ar": "مكتب عمليات الفعالية"},
+      "caption": {"en": "Registration and data-support desk during the workshop.", "ar": "مكتب التسجيل ودعم البيانات خلال الورشة."},
+      "orientation": "landscape",
+      "kind": "photo"
+    },
+    {
+      "number": 3,
+      "file": "figure-03-eventflow-dashboard.webp",
+      "title": {"en": "EventFlow operational workspace", "ar": "مساحة العمل التشغيلية في EventFlow"},
+      "caption": {"en": "EventFlow workspace for event setup and attendance monitoring, shown with non-identifying demonstration data.", "ar": "مساحة EventFlow لإعداد الفعالية ومتابعة الحضور، مع بيانات عرض غير قابلة للتعريف."},
+      "orientation": "landscape",
+      "kind": "system"
+    },
+    {
+      "number": 4,
+      "file": "figure-04-eventflow-reception.webp",
+      "title": {"en": "Mobile reception workflow", "ar": "سير الاستقبال عبر الهاتف"},
+      "caption": {"en": "Mobile reception view for scanning QR passes and managing attendance.", "ar": "واجهة الاستقبال عبر الهاتف لمسح بطاقات QR وإدارة الحضور."},
+      "orientation": "portrait",
+      "kind": "system"
+    },
+    {
+      "number": 5,
+      "file": "figure-05-qr-pass-preview.webp",
+      "title": {"en": "Bilingual QR pass design", "ar": "تصميم بطاقة QR ثنائية اللغة"},
+      "caption": {"en": "Bilingual QR pass layout used to test scanning and reception.", "ar": "تصميم بطاقة QR ثنائية اللغة لاختبار المسح والاستقبال."},
+      "orientation": "portrait",
+      "kind": "system"
+    },
+    {
+      "number": 6,
+      "file": "figure-06-project-team.webp",
+      "title": {"en": "Project team at the Damascus workshop", "ar": "فريق المشروع في ورشة دمشق"},
+      "caption": {"en": "Project team during the Damascus workshop, 10 December 2026.", "ar": "فريق المشروع خلال ورشة دمشق، 10 كانون الأول 2026."},
+      "orientation": "landscape",
+      "kind": "photo"
+    }
+  ],
+  "stack": [
+    "EventFlow",
+    "EventFlow Live",
+    "WhatsApp Connect",
+    "FastAPI",
+    "PostgreSQL",
+    "Next.js / React",
+    "KoBoToolbox / XLSForm",
+    "Python / Pandas",
+    "Excel",
+    "QR attendance operations"
+  ],
+  "evidence_ledger": [
+    {
+      "claim": {"en": "I served as Digital Registration, Data and Event Support Assistant as an independent contractor.", "ar": "عملت بصفة مساعد التسجيل الرقمي والبيانات ودعم الفعاليات كمتعاقد مستقل."},
+      "basis": {"en": "Signed service agreement for the Syria History Lab project.", "ar": "اتفاقية الخدمة الموقعة لمشروع مختبر التاريخ السوري."},
+      "status": "documented",
+      "limit": {"en": "Contract period: 10 November 2026–30 April 2027. This case study covers the Damascus event on 9–10 December 2026.", "ar": "مدة العقد من 10 تشرين الثاني 2026 إلى 30 نيسان 2027. تغطي هذه الدراسة فعالية دمشق يومي 9 و10 كانون الأول 2026."}
+    },
+    {
+      "claim": {"en": "The event register contained 75 records and the attendance log recorded 58 unique attendees.", "ar": "ضم سجل الفعالية 75 سجلاً وسجل الحضور 58 حضوراً فريداً."},
+      "basis": {"en": "Validated EventFlow attendance export and project workbook.", "ar": "تصدير حضور EventFlow المصادق عليه ومصنف عمل المشروع."},
+      "status": "documented",
+      "limit": {"en": "Counts describe this event only and do not imply wider adoption or performance improvement.", "ar": "تصف الأعداد هذه الفعالية فقط ولا تعني تبنياً أوسع أو تحسناً في الأداء."}
+    },
+    {
+      "claim": {"en": "The assessment dataset contained 78 records, including 33 matched pre/post pairs; 33 feedback forms were also validated.", "ar": "ضمّت بيانات التقييم 78 سجلاً، منها 33 زوجاً متطابقاً قبلياً وبعدياً؛ كما جرى التحقق من 33 استمارة ملاحظات."},
+      "basis": {"en": "Validated KoBo assessment and satisfaction datasets.", "ar": "بيانات KoBo المصادق عليها للتقييم والرضا."},
+      "status": "documented",
+      "limit": {"en": "The figures describe processed records. They are not presented as causal impact evidence.", "ar": "تصف الأرقام السجلات المعالجة ولا تُعرض كدليل على أثر سببي."}
+    },
+    {
+      "claim": {"en": "EventFlow and WhatsApp Connect were independently developed by me and applied in the engagement.", "ar": "طورت EventFlow وWhatsApp Connect بصورة مستقلة وطبقتهما ضمن هذا التعاقد."},
+      "basis": {"en": "Product source repositories, operational exports and project delivery artifacts.", "ar": "مستودعات مصدر المنتجين والتصديرات التشغيلية وملفات تسليم المشروع."},
+      "status": "documented-with-boundary",
+      "limit": {"en": "Candid Foundation did not commission and does not own either software product.", "ar": "لم تكلّف Candid Foundation ببناء أي من المنتجين ولا تملكهما."}
+    },
+    {
+      "claim": {"en": "The Apollodorus EventFlow Live session recorded 35 joins and 45 responses, with activity during 10 December 2026.", "ar": "سجلت جلسة أبولودورس عبر EventFlow Live مقدار 35 عملية انضمام و45 استجابة، مع نشاط خلال 10 كانون الأول 2026."},
+      "basis": {"en": "Read-only aggregate query of the deployed Live session and verified bilingual question configuration.", "ar": "استعلام تجميعي للقراءة فقط من جلسة Live المنشورة وإعداد الأسئلة الثنائي اللغة المتحقق منه."},
+      "status": "documented-aggregate",
+      "limit": {"en": "Only aggregate counts and prepared questions are published. Participant identifiers and individual answers remain private.", "ar": "تُنشر الأعداد المجمعة والأسئلة المعدة فقط، وتبقى معرفات المشاركين وإجاباتهم الفردية خاصة."}
+    }
+  ],
+  "locales": {
+    "en": {
+      "language_name": "English",
+      "meta_title": "Syria History Lab Digital Operations | Anas Al-Najjar",
+      "meta_description": "A bilingual case study of digital registration, EventFlow attendance, KoBo data collection and reporting for the Syria History Lab workshop in Damascus.",
+      "eyebrow": "International project engagement · 9–10 December 2026",
+      "title": "Syria History Lab — Damascus",
+      "subtitle": "Digital registration, event operations and evidence-ready data workflows for a two-day international project workshop.",
+      "status_label": "Completed event delivery",
+      "context_value": "Candid Foundation gGmbH · Independent contractor",
+      "brief_index": "02 / CASE STUDY",
+      "hero_statement": "I connected registration, communications, attendance and evaluation into one controlled operating flow.",
+      "brief_role": "Digital Registration, Data and Event Support Assistant",
+      "brief_privacy": "Authorized images and non-identifying system evidence only",
+      "executive_title": "Project overview",
+      "executive": [
+        "Candid Foundation gGmbH delivered the Syria History Lab workshop in Damascus on 9–10 December 2026. I joined the project as an independent contractor responsible for digital registration, participant data, event support and the technical workflows behind attendance and evaluation.",
+        "I prepared a connected operating flow across the approved participant register, EventFlow, WhatsApp Connect, EventFlow Live and KoBoToolbox. This covered invitations and QR passes, reception and attendance, live audience interaction, pre/post assessment, participant feedback, validation and reporting handover.",
+        "EventFlow and WhatsApp Connect are products I developed independently and applied to this engagement. They were not commissioned by Candid Foundation and are not owned by the organization."
+      ],
+      "challenge_title": "Operational challenges",
+      "challenge_intro": "The work required accurate data and a smooth participant journey across several tools, while keeping decision authority and data access within the project's approved boundaries.",
+      "challenges": [
+        "Maintain one current participant register across invitations, badges, attendance and reporting.",
+        "Prepare bilingual QR passes and support timely, authorized delivery to participants.",
+        "Keep reception fast while preserving reliable check-in and check-out records across two days.",
+        "Connect attendance data with pre/post assessment and feedback without exposing personal records.",
+        "Validate duplicates, missing identifiers and mismatched records before reporting and handover.",
+        "Support devices and digital tools during the event without taking over participant selection or project management decisions."
+      ],
+      "objectives_title": "Objectives",
+      "objectives": [
+        "Create a dependable registration-to-attendance workflow.",
+        "Use secure QR passes for reception operations.",
+        "Collect assessment and feedback data through structured forms.",
+        "Prepare and operate real-time audience interaction through EventFlow Live.",
+        "Produce validated datasets and concise operational reporting.",
+        "Hand over records and outputs in a controlled, reusable structure."
+      ],
+      "role_title": "My responsibilities and contribution",
+      "role_intro": "My scope was technical and administrative. I did not manage the overall project, train workshop content, select participants or represent the organization.",
+      "responsibilities": [
+        "Prepared and maintained the approved participant register and reviewed records for completeness, consistency and duplication.",
+        "Configured EventFlow for participant import, QR pass generation, reception and two-day attendance tracking.",
+        "Applied WhatsApp Connect to authorized invitation and pass delivery workflows, with explicit campaign controls.",
+        "Prepared and operated an EventFlow Live session for presenter-led questions and real-time audience responses.",
+        "Prepared KoBoToolbox pre/post assessment and participant-feedback forms and supported their event use.",
+        "Supported badges, devices, reception procedures, troubleshooting and coordination with authorized project personnel.",
+        "Reconciled attendance, assessment and feedback exports and prepared dashboards, analyses and structured handover files."
+      ],
+      "architecture_title": "Digital solutions and data flow",
+      "architecture_intro": "I designed the operating flow so each tool had a clear responsibility and each output could be reconciled back to the approved register. EventFlow handled registration and event operations, WhatsApp Connect handled controlled delivery, EventFlow Live handled audience interaction, and KoBo handled structured assessment and feedback.",
+      "live_title": "EventFlow Live — Real-Time Audience Engagement",
+      "live_intro": "EventFlow Live was prepared as a core part of the workshop technology, not as an administrative add-on. It gave the presenter a controlled live stage and gave participants a bilingual mobile interface for responding without creating accounts.",
+      "live_implemented_title": "Implemented in EventFlow Live",
+      "live_implemented": [
+        "Standalone or event-linked live sessions with up to 20 managed questions.",
+        "Single-answer multiple choice, word cloud, 1–5 rating and open-ended response types.",
+        "Dedicated presenter mode with secure recovery, join QR, fullscreen stage and open, close, reveal and hide controls.",
+        "Mobile Arabic/English participant interface with anonymous participation and reconnect handling.",
+        "Near-real-time response counts and visualizations for choices, ratings, words and selected open answers.",
+        "Session editing, question ordering, live control and response export."
+      ],
+      "live_used_title": "Demonstrably used for the Damascus workshop",
+      "live_used": [
+        "A bilingual session titled “Apollodorus of Damascus” was prepared with two single-answer multiple-choice questions.",
+        "Production records show 35 audience joins and 45 question responses for the session.",
+        "Recorded response activity continued through 10 December 2026, during the workshop dates.",
+        "Only aggregate usage evidence is published; no participant identity or individual answer is exposed."
+      ],
+      "live_metrics": [
+        {"value": "35", "label": "audience joins recorded for the prepared Live session"},
+        {"value": "45", "label": "question responses recorded across the session"},
+        {"value": "2", "label": "bilingual Apollodorus questions prepared and used"}
+      ],
+      "live_image": "figure-07-eventflow-live-studio.webp",
+      "live_image_alt": "EventFlow Live bilingual session and question management interface",
+      "live_image_caption": "The actual EventFlow Live session studio in production, shown without participant data or a presenter recovery key. The interface supports bilingual session and question preparation.",
+      "live_questions_title": "Prepared interactive content: Apollodorus of Damascus",
+      "live_questions_intro": "These questions are reproduced from the verified Live session configuration. They were configured as single-answer multiple-choice interactions, with live response distribution rather than automated quiz scoring.",
+      "live_questions": [
+        {
+          "type": "Audience familiarity poll",
+          "prompt": "Do you know who Apollodorus of Damascus was?",
+          "options": ["Yes, I know him well.", "No, I do not know who he was.", "I have some basic knowledge about him."]
+        },
+        {
+          "type": "Single-answer knowledge check",
+          "prompt": "Which pair of structures is attributed to Apollodorus of Damascus?",
+          "options": ["The Colosseum and the Trevi Fountain", "Trajan's Column and the Danube Bridge", "The Colosseum and the Danube Bridge", "Trajan's Column and the Trevi Fountain"]
+        }
+      ],
+      "live_boundary_title": "Verified feature boundary",
+      "live_boundary": "The audited EventFlow revision does not implement multiple-correct-answer selection or automated correct-answer scoring. The Damascus session used single-answer multiple-choice questions. I therefore do not present multiple-correct-answer quizzes as a delivered capability.",
+      "implementation_title": "Implementation approach",
+      "implementation_intro": "The implementation focused on practical control points: one approved source list, repeatable imports, safe communications, quick reception and traceable reporting.",
+      "implementation_steps": [
+        {"title": "Prepare the controlled register", "text": "Clean and structure the approved list, define participant identifiers and resolve missing or duplicate information with the Project Lead."},
+        {"title": "Configure EventFlow", "text": "Import records, prepare the workshop, generate bilingual QR passes and test reception devices before the event."},
+        {"title": "Deliver authorized communications", "text": "Use WhatsApp Connect for approved invitation and pass campaigns without treating message acceptance as proof of delivery."},
+        {"title": "Run reception and attendance", "text": "Support QR check-in and check-out, monitor exceptions and preserve a usable two-day attendance history."},
+        {"title": "Run live audience interaction", "text": "Prepare the bilingual Apollodorus session, present questions, monitor participation and visualize aggregate responses in real time."},
+        {"title": "Collect and reconcile evidence", "text": "Operate KoBo assessment and feedback forms, match eligible records and document validation issues before analysis."},
+        {"title": "Report and hand over", "text": "Prepare validated attendance, assessment and feedback outputs, dashboards and supporting documentation for the organization."}
+      ],
+      "workflows_title": "Reporting and data deliverables",
+      "workflows": [
+        {"title": "Participant register", "text": "A cleaned event register aligned with identifiers, passes and attendance records."},
+        {"title": "Attendance log", "text": "Two-day check-in and check-out data with unique-attendance and exception summaries."},
+        {"title": "Assessment dataset", "text": "Validated pre/post records with a documented matching approach for paired analysis."},
+        {"title": "Feedback dataset", "text": "Structured participant-feedback data prepared for descriptive reporting."},
+        {"title": "Live interaction summary", "text": "Aggregate joins and question responses from EventFlow Live, without publishing participant-level answers."},
+        {"title": "Dashboards and summaries", "text": "Operational attendance, participant-profile and assessment summaries built from validated sources."},
+        {"title": "Handover package", "text": "Final registers, exports, reports, validation notes and supporting files transferred in an organized structure."}
+      ],
+      "results_title": "Verified project metrics",
+      "results_intro": "These figures come from the validated event workbook and KoBo exports. They describe the delivered data operation; they do not imply that I managed the workshop programme or caused the learning outcomes.",
+      "outcomes": [
+        "75 records maintained in the event register: 62 participants and 13 organizing-team records.",
+        "58 unique attendees recorded across 9–10 December 2026, with 48 attending both days.",
+        "78 assessment records validated: 45 pre-assessment and 33 post-assessment submissions.",
+        "33 pre/post pairs matched for analysis using documented identifiers.",
+        "33 participant-feedback submissions validated for descriptive reporting.",
+        "The Apollodorus EventFlow Live session recorded 35 audience joins and 45 question responses.",
+        "Registration, QR attendance, assessment, feedback and reporting outputs reconciled for handover."
+      ],
+      "evidence_title": "Scope and evidence notes",
+      "evidence_intro": "The case study uses contract records, validated operational exports and authorized project assets. Personal data and internal reports remain outside the public portfolio.",
+      "screenshots_title": "Project gallery",
+      "screenshots_intro": "Authorized photographs show the operating context. Product interfaces use synthetic demonstration data, never project participant records.",
+      "stack_title": "Technology stack",
+      "product_disclaimer": "EventFlow—including EventFlow Live—and WhatsApp Connect are independently developed products owned by me. I applied them during this engagement; Candid Foundation did not commission their development and does not own them.",
+      "download_label": "Download PDF",
+      "back_label": "Back to portfolio",
+      "language_label": "العربية",
+      "figure_label": "Figure",
+      "document_note": "Independent project engagement with Candid Foundation gGmbH.",
+      "editorial_v2": {
+        "hero_deck": "I designed and operated the digital workflow behind registration, participant communications, QR attendance, live audience engagement and evaluation for a two-day international workshop in Damascus.",
+        "role": "Digital Registration, Data and Event Support Assistant",
+        "client": "Candid Foundation gGmbH",
+        "event": "Damascus · 9–10 December 2026",
+        "context_title": "The engagement",
+        "context": [
+          "Candid Foundation gGmbH held Syria History Lab in Damascus on 9–10 December 2026. My engagement began on 10 November as an independent contractor responsible for participant data, digital registration, event technology, evaluation workflows and reporting support.",
+          "I brought EventFlow—including EventFlow Live—and WhatsApp Connect, products I developed independently, into the engagement and connected them with KoBoToolbox to support the complete event workflow."
+        ],
+        "journey_title": "One connected participant journey",
+        "journey_intro": "The approved register was the starting point for invitations, QR passes and reception. Attendance, live interaction, assessment and feedback then returned structured data for validation, analysis and handover.",
+        "operations_title": "Registration, communications and attendance",
+        "operations": [
+          "I cleaned and structured 75 records—62 participants and 13 organizing-team records—then imported the approved register into EventFlow, prepared bilingual QR passes and configured the reception workflow.",
+          "WhatsApp Connect supported the approved invitation and pass-delivery process. During the workshop I operated the QR check-in and check-out flow, supported reception devices and exceptions, and maintained the two-day attendance history. The final log recorded 58 unique attendees, including 48 who attended both days."
+        ],
+        "live_title": "EventFlow Live in the workshop",
+        "live": [
+          "EventFlow Live added a bilingual interactive layer to the workshop. The presenter could manage questions from a dedicated view, participants joined from their phones through a QR code, and aggregate responses appeared in real time.",
+          "For the session on Apollodorus of Damascus, I prepared two single-answer multiple-choice questions. The live session recorded 35 audience joins and 45 question responses."
+        ],
+        "live_metrics": [
+          {"value": "35", "label": "audience joins"},
+          {"value": "45", "label": "question responses"},
+          {"value": "2", "label": "bilingual questions"}
+        ],
+        "data_title": "Assessment, analysis and handover",
+        "data": [
+          "I prepared KoBoToolbox forms for the pre/post assessment and participant feedback. After the workshop, I reconciled identifiers and reviewed duplicates, missing values and unmatched records across the register, attendance, assessment and feedback datasets.",
+          "The final assessment dataset contained 78 records: 45 pre-assessment and 33 post-assessment submissions. I matched 33 pre/post pairs for analysis, validated 33 feedback submissions and prepared dashboards, summaries and organized handover files."
+        ],
+        "data_metrics": [
+          {"value": "78", "label": "validated assessment records"},
+          {"value": "33", "label": "matched pre/post pairs"},
+          {"value": "33", "label": "validated feedback submissions"}
+        ],
+        "outcomes_title": "Project outcomes",
+        "outcomes": [
+          "I handed over a reconciled event register, the two-day attendance history, validated assessment and feedback datasets, EventFlow Live interaction totals, dashboards and organized project files.",
+          "The resulting workflow kept registration, field operations and reporting connected from the first invitation through final handover."
+        ],
+        "stack_title": "Technology stack",
+        "stack": [
+          "EventFlow",
+          "EventFlow Live",
+          "WhatsApp Connect",
+          "FastAPI",
+          "PostgreSQL",
+          "Next.js / React",
+          "KoBoToolbox / XLSForm",
+          "Python / Pandas",
+          "Excel"
+        ]
+      }
+    },
+    "ar": {
+      "language_name": "العربية",
+      "meta_title": "العمليات الرقمية لمختبر التاريخ السوري | أنس النجار",
+      "meta_description": "دراسة حالة ثنائية اللغة للتسجيل الرقمي وحضور EventFlow وجمع بيانات KoBo وإعداد التقارير لورشة مختبر التاريخ السوري في دمشق.",
+      "eyebrow": "تعاقد ضمن مشروع دولي · 9–10 كانون الأول 2026",
+      "title": "مختبر التاريخ السوري — دمشق",
+      "subtitle": "التسجيل الرقمي وعمليات الفعالية وسير بيانات جاهز للتحليل ضمن ورشة دولية امتدت ليومين.",
+      "status_label": "تسليم فعالية مكتمل",
+      "context_value": "Candid Foundation gGmbH · متعاقد مستقل",
+      "brief_index": "02 / دراسة حالة",
+      "hero_statement": "ربطت التسجيل والتواصل والحضور والتقييم ضمن سير تشغيلي واحد ومنضبط.",
+      "brief_role": "مساعد التسجيل الرقمي والبيانات ودعم الفعاليات",
+      "brief_privacy": "صور مصرح بها وأدلة نظام غير قابلة للتعريف فقط",
+      "executive_title": "نظرة عامة على المشروع",
+      "executive": [
+        "نفذت Candid Foundation gGmbH ورشة مختبر التاريخ السوري في دمشق يومي 9 و10 كانون الأول 2026. انضممت إلى المشروع كمتعاقد مستقل مسؤول عن التسجيل الرقمي وبيانات المشاركين ودعم الفعالية وسير العمل التقني للحضور والتقييم.",
+        "أعددت سيراً تشغيلياً مترابطاً بين سجل المشاركين المعتمد وEventFlow وWhatsApp Connect وEventFlow Live وKoBoToolbox. شمل ذلك الدعوات وبطاقات QR والاستقبال والحضور والتفاعل المباشر مع الجمهور والتقييم القبلي والبعدي وملاحظات المشاركين والتحقق وتسليم التقارير.",
+        "EventFlow وWhatsApp Connect منتجان طورتهما بصورة مستقلة وطبقتهما ضمن هذا التعاقد. لم تكلّف Candid Foundation ببنائهما ولا تملكهما."
+      ],
+      "challenge_title": "التحديات التشغيلية",
+      "challenge_intro": "تطلب العمل بيانات دقيقة وتجربة سلسة للمشارك عبر عدة أدوات، مع إبقاء سلطة القرار والوصول إلى البيانات ضمن الحدود المعتمدة للمشروع.",
+      "challenges": [
+        "الحفاظ على سجل واحد ومحدث للمشاركين عبر الدعوات والبطاقات والحضور والتقارير.",
+        "إعداد بطاقات QR ثنائية اللغة ودعم إرسالها في الوقت المناسب وبصورة مصرح بها.",
+        "تسريع الاستقبال مع الحفاظ على سجلات موثوقة للدخول والخروج خلال يومين.",
+        "ربط بيانات الحضور بالتقييم القبلي والبعدي وملاحظات المشاركين من دون كشف السجلات الشخصية.",
+        "معالجة التكرارات والمعرفات الناقصة والسجلات غير المتطابقة قبل إعداد التقارير والتسليم.",
+        "دعم الأجهزة والأدوات الرقمية أثناء الفعالية من دون تولي اختيار المشاركين أو قرارات إدارة المشروع."
+      ],
+      "objectives_title": "الأهداف",
+      "objectives": [
+        "إنشاء سير موثوق من التسجيل إلى الحضور.",
+        "استخدام بطاقات QR آمنة لعمليات الاستقبال.",
+        "جمع بيانات التقييم والملاحظات عبر نماذج منظمة.",
+        "إعداد وتشغيل تفاعل مباشر مع الجمهور عبر EventFlow Live.",
+        "إنتاج بيانات مصادق عليها وتقارير تشغيلية موجزة.",
+        "تسليم السجلات والمخرجات ضمن بنية منظمة قابلة لإعادة الاستخدام."
+      ],
+      "role_title": "مسؤولياتي ومساهمتي",
+      "role_intro": "كان نطاق دوري تقنياً وإدارياً. لم أتول إدارة المشروع ككل، أو تدريب محتوى الورشة، أو اختيار المشاركين، أو تمثيل المؤسسة.",
+      "responsibilities": [
+        "إعداد سجل المشاركين المعتمد وتحديثه ومراجعة اكتمال السجلات واتساقها وتكرارها.",
+        "تهيئة EventFlow لاستيراد المشاركين وتوليد بطاقات QR والاستقبال وتتبع الحضور ليومين.",
+        "تطبيق WhatsApp Connect في سير إرسال الدعوات والبطاقات المصرح به، مع ضوابط واضحة للحملات.",
+        "إعداد وتشغيل جلسة EventFlow Live لأسئلة يقودها المقدم واستجابات الجمهور لحظياً.",
+        "إعداد نماذج KoBoToolbox للتقييم القبلي والبعدي ولملاحظات المشاركين ودعم استخدامها أثناء الفعالية.",
+        "دعم البطاقات والأجهزة وإجراءات الاستقبال واستكشاف الأعطال والتنسيق مع موظفي المشروع المصرح لهم.",
+        "مطابقة تصديرات الحضور والتقييم والملاحظات وإعداد لوحات المتابعة والتحليلات وملفات التسليم المنظمة."
+      ],
+      "architecture_title": "الحلول الرقمية وتدفق البيانات",
+      "architecture_intro": "صممت سير العمل بحيث تكون لكل أداة مسؤولية واضحة ويمكن مطابقة كل مخرج مع السجل المعتمد. تولى EventFlow التسجيل وعمليات الفعالية، وتولى WhatsApp Connect الإرسال المنضبط، وتولى EventFlow Live تفاعل الجمهور، وتولى KoBo التقييم والملاحظات المنظمة.",
+      "live_title": "EventFlow Live — تفاعل الجمهور لحظة بلحظة",
+      "live_intro": "أُعد EventFlow Live كجزء أساسي من تقنية الورشة، لا كإضافة إدارية. منح المقدم مساحة عرض مضبوطة، ومنح المشاركين واجهة هاتف ثنائية اللغة للإجابة من دون إنشاء حسابات.",
+      "live_implemented_title": "القدرات المنفذة في EventFlow Live",
+      "live_implemented": [
+        "جلسات مباشرة مستقلة أو مرتبطة بفعالية مع إدارة ما يصل إلى 20 سؤالاً.",
+        "اختيار واحد من متعدد، وسحابة كلمات، وتقييم من 1 إلى 5، وإجابة مفتوحة.",
+        "وضع مخصص للمقدم مع استعادة آمنة للصلاحية ورمز انضمام QR وعرض ملء الشاشة وضوابط الفتح والإغلاق والإظهار والإخفاء.",
+        "واجهة مشارك عربية/إنجليزية عبر الهاتف مع مشاركة بلا حساب ومعالجة انقطاع الاتصال.",
+        "عدادات ومرئيات شبه لحظية للاختيارات والتقييمات والكلمات وإجابات مفتوحة مختارة.",
+        "تعديل الجلسة وترتيب الأسئلة والتحكم المباشر وتصدير الاستجابات."
+      ],
+      "live_used_title": "ما ثبت استخدامه في ورشة دمشق",
+      "live_used": [
+        "أُعدت جلسة ثنائية اللغة بعنوان «أبولودورس الدمشقي» تضم سؤالين من نوع الاختيار الواحد من متعدد.",
+        "تُظهر سجلات الإنتاج 35 عملية انضمام و45 استجابة للأسئلة ضمن الجلسة.",
+        "استمر تسجيل الاستجابات حتى 10 كانون الأول 2026، ضمن تاريخي الورشة.",
+        "تُنشر مؤشرات مجمعة فقط، من دون كشف هوية أي مشارك أو إجابته الفردية."
+      ],
+      "live_metrics": [
+        {"value": "35", "label": "عملية انضمام مسجلة للجلسة المباشرة"},
+        {"value": "45", "label": "استجابة للأسئلة مسجلة ضمن الجلسة"},
+        {"value": "2", "label": "سؤالان ثنائيا اللغة عن أبولودورس أُعدا واستُخدما"}
+      ],
+      "live_image": "figure-07-eventflow-live-studio.webp",
+      "live_image_alt": "واجهة EventFlow Live الثنائية اللغة لإدارة الجلسة والأسئلة",
+      "live_image_caption": "واجهة الاستوديو الفعلية في EventFlow Live على بيئة الإنتاج، من دون بيانات مشاركين أو رابط استعادة صلاحية المقدم. تدعم الواجهة إعداد الجلسة والأسئلة باللغتين.",
+      "live_questions_title": "المحتوى التفاعلي المُعد: أبولودورس الدمشقي",
+      "live_questions_intro": "نُقلت هذه الأسئلة من إعداد جلسة Live الموثق. هُيئت كتفاعلات اختيار واحد من متعدد، مع عرض توزيع الاستجابات مباشرة من دون تصحيح آلي للاختبار.",
+      "live_questions": [
+        {
+          "type": "استطلاع معرفة الجمهور",
+          "prompt": "هل تعرف من هو أبولودورس الدمشقي؟",
+          "options": ["نعم، أعرفه جيداً.", "لا، لا أعرفه.", "لدي معلومات بسيطة عنه."]
+        },
+        {
+          "type": "سؤال معرفة بإجابة واحدة",
+          "prompt": "أي من مجموعات الأعمال التالية تُنسب إلى أبولودورس الدمشقي؟",
+          "options": ["الكولوسيوم ونافورة تريفي", "عمود تراجان وجسر الدانوب", "الكولوسيوم وجسر الدانوب", "عمود تراجان ونافورة تريفي"]
+        }
+      ],
+      "live_boundary_title": "حدود القدرة المتحقق منها",
+      "live_boundary": "لا يدعم إصدار EventFlow الذي دققته اختيار عدة إجابات صحيحة أو التصحيح الآلي للإجابة الصحيحة. استخدمت جلسة دمشق أسئلة اختيار واحد من متعدد؛ لذلك لا أقدّم أسئلة الاختيار متعدد الإجابات الصحيحة كقدرة منفذة.",
+      "implementation_title": "منهجية التنفيذ",
+      "implementation_intro": "ركز التنفيذ على نقاط ضبط عملية: قائمة مصدر معتمدة، واستيراد قابل للتكرار، وتواصل آمن، واستقبال سريع، وتقارير قابلة للتتبع.",
+      "implementation_steps": [
+        {"title": "إعداد السجل المنضبط", "text": "تنظيف القائمة المعتمدة وتنظيمها وتعريف معرفات المشاركين ومعالجة المعلومات الناقصة أو المكررة مع قائد المشروع."},
+        {"title": "تهيئة EventFlow", "text": "استيراد السجلات وإعداد الورشة وتوليد بطاقات QR ثنائية اللغة واختبار أجهزة الاستقبال قبل الفعالية."},
+        {"title": "إرسال التواصل المصرح به", "text": "استخدام WhatsApp Connect لحملات الدعوات والبطاقات المعتمدة من دون اعتبار قبول API دليلاً على التسليم."},
+        {"title": "تشغيل الاستقبال والحضور", "text": "دعم تسجيل الدخول والخروج عبر QR ومتابعة الاستثناءات والحفاظ على سجل حضور قابل للاستخدام ليومين."},
+        {"title": "تشغيل التفاعل المباشر", "text": "إعداد جلسة أبولودورس الثنائية اللغة وعرض الأسئلة ومتابعة المشاركة وإظهار الاستجابات المجمعة لحظياً."},
+        {"title": "جمع الأدلة ومطابقتها", "text": "تشغيل نماذج KoBo للتقييم والملاحظات ومطابقة السجلات المؤهلة وتوثيق مشكلات التحقق قبل التحليل."},
+        {"title": "إعداد التقارير والتسليم", "text": "إعداد مخرجات الحضور والتقييم والملاحظات المصادق عليها ولوحات المتابعة والوثائق الداعمة للمؤسسة."}
+      ],
+      "workflows_title": "مخرجات البيانات والتقارير",
+      "workflows": [
+        {"title": "سجل المشاركين", "text": "سجل فعالية منقح ومتوافق مع المعرفات والبطاقات وسجلات الحضور."},
+        {"title": "سجل الحضور", "text": "بيانات دخول وخروج ليومين مع ملخصات الحضور الفريد والاستثناءات."},
+        {"title": "بيانات التقييم", "text": "سجلات قبلية وبعدية مصادق عليها مع منهجية موثقة للمطابقة والتحليل المقترن."},
+        {"title": "بيانات الملاحظات", "text": "ملاحظات مشاركين منظمة ومهيأة للتقارير الوصفية."},
+        {"title": "ملخص التفاعل المباشر", "text": "أعداد الانضمام والاستجابات المجمعة من EventFlow Live من دون نشر إجابات على مستوى الأفراد."},
+        {"title": "لوحات المتابعة والملخصات", "text": "ملخصات تشغيلية للحضور وملف المشاركين والتقييم مبنية على مصادر مصادق عليها."},
+        {"title": "حزمة التسليم", "text": "السجلات النهائية والتصديرات والتقارير وملاحظات التحقق والملفات الداعمة ضمن بنية منظمة."}
+      ],
+      "results_title": "مؤشرات المشروع الموثقة",
+      "results_intro": "تأتي هذه الأرقام من مصنف الفعالية وتصديرات KoBo المصادق عليها. تصف عملية البيانات المسلّمة ولا تعني أنني أدرت برنامج الورشة أو تسببت في نتائج التعلم.",
+      "outcomes": [
+        "75 سجلاً في سجل الفعالية: 62 مشاركاً و13 سجلاً لفريق التنظيم.",
+        "58 حضوراً فريداً خلال 9 و10 كانون الأول 2026، منهم 48 حضروا اليومين.",
+        "78 سجل تقييم مصادقاً عليه: 45 قبلياً و33 بعدياً.",
+        "33 زوجاً قبلياً وبعدياً طُوبق للتحليل باستخدام معرفات موثقة.",
+        "33 استمارة ملاحظات مشاركين جرى التحقق منها للتقارير الوصفية.",
+        "سجلت جلسة أبولودورس عبر EventFlow Live مقدار 35 عملية انضمام و45 استجابة للأسئلة.",
+        "مطابقة مخرجات التسجيل والحضور عبر QR والتقييم والملاحظات والتقارير للتسليم."
+      ],
+      "evidence_title": "ملاحظات النطاق والأدلة",
+      "evidence_intro": "تعتمد الدراسة على سجلات العقد والتصديرات التشغيلية المصادق عليها وأصول المشروع المصرح بها. تبقى البيانات الشخصية والتقارير الداخلية خارج المحفظة العامة.",
+      "screenshots_title": "معرض المشروع",
+      "screenshots_intro": "توضح الصور المصرح بها سياق التشغيل. تستخدم واجهات المنتجات بيانات عرض اصطناعية ولا تعرض سجلات مشاركي المشروع.",
+      "stack_title": "الحزمة التقنية",
+      "product_disclaimer": "EventFlow، بما فيه EventFlow Live، وWhatsApp Connect منتجات مستقلة أملكها وطورتها. طبقتها خلال هذا التعاقد؛ لم تكلّف Candid Foundation بتطويرها ولا تملكها.",
+      "download_label": "تنزيل PDF",
+      "back_label": "العودة إلى المحفظة",
+      "language_label": "English",
+      "figure_label": "الشكل",
+      "document_note": "تعاقد مستقل ضمن مشروع Candid Foundation gGmbH.",
+      "editorial_v2": {
+        "hero_deck": "صممت وشغلت المسار الرقمي للتسجيل والتواصل مع المشاركين والحضور عبر QR والتفاعل المباشر والتقييم ضمن ورشة دولية امتدت يومين في دمشق.",
+        "role": "مساعد التسجيل الرقمي والبيانات ودعم الفعالية",
+        "client": "Candid Foundation gGmbH",
+        "event": "دمشق · 9–10 كانون الأول 2026",
+        "context_title": "سياق المشروع",
+        "context": [
+          "نظمت Candid Foundation gGmbH ورشة مختبر التاريخ السوري في دمشق يومي 9 و10 كانون الأول 2026. بدأت مهمتي في 10 تشرين الثاني بصفتي متعاقداً مستقلاً مسؤولاً عن بيانات المشاركين والتسجيل الرقمي وتقنيات الفعالية ومسارات التقييم ودعم التقارير.",
+          "وظفت في المشروع EventFlow، بما فيه EventFlow Live، وWhatsApp Connect، وهي منتجات طورتها بصورة مستقلة، وربطتها مع KoBoToolbox لخدمة مسار العمل الكامل للفعالية."
+        ],
+        "journey_title": "رحلة رقمية مترابطة للمشارك",
+        "journey_intro": "انطلق العمل من سجل المشاركين المعتمد لإعداد الدعوات وبطاقات QR والاستقبال، ثم عادت بيانات الحضور والتفاعل والتقييم والملاحظات ضمن مسار منظم للتحقق والتحليل والتسليم.",
+        "operations_title": "التسجيل والتواصل وإدارة الحضور",
+        "operations": [
+          "نظفت ونظمت 75 سجلاً، منها 62 للمشاركين و13 لفريق التنظيم، ثم استوردت السجل المعتمد إلى EventFlow وأعددت بطاقات QR ثنائية اللغة وهيأت مسار الاستقبال.",
+          "استخدمت WhatsApp Connect في إرسال الدعوات والبطاقات المعتمدة. وخلال الورشة شغلت مسار تسجيل الدخول والخروج عبر QR، ودعمت أجهزة الاستقبال ومعالجة الحالات الاستثنائية، وحافظت على سجل حضور اليومين. بلغ عدد الحضور الفريد 58 شخصاً، منهم 48 حضروا اليومين."
+        ],
+        "live_title": "EventFlow Live داخل الورشة",
+        "live": [
+          "أضاف EventFlow Live طبقة تفاعلية ثنائية اللغة إلى الورشة. أدار مقدم الجلسة الأسئلة من واجهة مخصصة، وانضم المشاركون عبر رمز QR من هواتفهم، وظهرت الاستجابات المجمعة مباشرة.",
+          "أعددت لجلسة أبولودورس الدمشقي سؤالين من نوع الاختيار الواحد من متعدد. سجلت الجلسة 35 عملية انضمام و45 استجابة للأسئلة."
+        ],
+        "live_metrics": [
+          {"value": "35", "label": "انضمام للجلسة"},
+          {"value": "45", "label": "استجابة مباشرة"},
+          {"value": "2", "label": "سؤالان تفاعليان باللغتين"}
+        ],
+        "data_title": "التقييم والتحليل والتسليم",
+        "data": [
+          "أعددت نماذج KoBoToolbox للتقييم القبلي والبعدي ولملاحظات المشاركين. وبعد الورشة طابقت المعرفات وراجعت التكرارات والقيم الناقصة والسجلات غير المتطابقة بين سجل المشاركين والحضور والتقييم والملاحظات.",
+          "تضمنت بيانات التقييم النهائية 78 سجلاً: 45 تقييماً قبلياً و33 تقييماً بعدياً. طابقت 33 زوجاً قبلياً وبعدياً للتحليل، وتحققت من 33 استمارة ملاحظات، وأعددت لوحات المعلومات والملخصات وملفات التسليم المنظمة."
+        ],
+        "data_metrics": [
+          {"value": "78", "label": "سجلات تقييم متحقق منها"},
+          {"value": "33", "label": "أزواج قبلية وبعدية متطابقة"},
+          {"value": "33", "label": "استمارات ملاحظات متحقق منها"}
+        ],
+        "outcomes_title": "نتائج المشروع",
+        "outcomes": [
+          "سلمت فريق المشروع سجل فعالية مطابقاً، وسجل حضور ليومين، ومجموعات بيانات مدققة للتقييم والملاحظات، ومؤشرات التفاعل عبر EventFlow Live، ولوحات معلومات وملفات مشروع منظمة.",
+          "حافظ مسار العمل على ترابط التسجيل والتشغيل الميداني وإعداد التقارير منذ الدعوة الأولى وحتى التسليم النهائي."
+        ],
+        "stack_title": "التقنيات المستخدمة",
+        "stack": [
+          "EventFlow",
+          "EventFlow Live",
+          "WhatsApp Connect",
+          "FastAPI",
+          "PostgreSQL",
+          "Next.js / React",
+          "KoBoToolbox / XLSForm",
+          "Python / Pandas",
+          "Excel"
+        ]
+      }
+    }
+  }
+}

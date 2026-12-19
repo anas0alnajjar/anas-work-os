@@ -1,0 +1,27 @@
+# Installed as public_html/.htaccess. /os has its own PHP access rules.
+Options -Indexes -MultiViews
+DirectoryIndex index.html index.php
+RewriteEngine On
+
+# Preserve both English bookmarks without serving the superseded PDFs.
+RewriteRule "^assets/docs/(KoBo_Automation|Reporting_Operations)_Case_Study_EN\.pdf$" https://anas.masar-up.com/assets/docs/KoBo_Case_Reporting_EN.pdf [R=301,L]
+
+# Deny private paths even if an authoring directory is copied by mistake.
+RewriteRule "(^|/)\." - [F,NC,L]
+RewriteRule "^(content|templates|tools|deployment|deploy|tests|docs|vendor|node_modules)(/|$)" - [F,NC,L]
+RewriteRule "^os/(includes|sql|storage|cron)(/|$)" - [F,NC,L]
+
+# The portfolio is static. Do not execute arbitrary scripts outside Work OS.
+RewriteRule "^os(/|$)" - [L]
+RewriteRule "^(index\.html|style\.css|script\.js|robots\.txt|sitemap\.xml)?$" - [L]
+RewriteRule "^projects/[a-z0-9-]+(/ar)?(/(index\.html)?)?$" - [L]
+RewriteRule "^assets/(css/[a-z0-9-]+\.css|docs/[A-Za-z0-9_-]+\.pdf|(img|case-studies)/[A-Za-z0-9_/-]+\.(png|jpe?g|webp|svg))$" - [L]
+RewriteRule "^" - [F,L]
+
+<FilesMatch "(?i)(^\.|^config.*\.php|^install\.php$|~$|\.(bak|env|ini|log|sql|md|json|map|py|ps1|sh|ya?ml|zip|gz|pem|key)$)">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
